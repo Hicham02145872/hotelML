@@ -1,0 +1,13 @@
+{
+  "version": "v20260414_190734",
+  "created_at_utc": "2026-04-14T19:07:36.916090+00:00",
+  "best_sentiment_model": "logistic_regression",
+  "cv_best_sentiment_model": "logistic_regression",
+  "files": {
+    "sentiment_pipeline": "sentiment_pipeline.joblib",
+    "aspect_pipeline": "aspect_pipeline.joblib",
+    "sentiment_vectorizer": "sentiment_vectorizer.joblib",
+    "aspect_vectorizer": "aspect_vectorizer.joblib",
+    "aspect_label_binarizer": "aspect_label_binarizer.joblib"
+  }
+}

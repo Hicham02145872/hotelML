@@ -1,0 +1,603 @@
+reviewUrl,hotel_id,hotel_name,reviewScore,raw_text,pseudo_aspects,pred_aspects_text,manual_aspects,is_review_clear,annotation_notes
+9da0ee7dbdc892f0,1633983,Banyan Tree Tamouda Bay,8.0,"Most beautiful hôtel room ever. You dont have any option to eat outside, everything is super far. Its a shame cause the hotel restaurants are very good but way too expensive for what they are.","room, value","room, value",,,
+85c0866989feb7f2,11137374,Sofitel Agadir Royal Bay Resort,10.0,Excellent service Tout Rien,service,service,,,
+838c592050133403,98910,Ibis El Jadida,1.0,nothing they charge me twice for one night,,,,,
+575d850540f279fc,4596817,Aparthotel Adagio Premium Casablanca City Center,6.0,"Emplacement •	Le nettoyage général de la chambre et des couloirs pourrait être renforcé.
+	•	La réactivité du personnel face aux demandes mérite d’être plus rapide.
+	•	Le système d’extraction de l’humidité dans la salle de bain n’est pas suffisant et devrait être revu.",,,,,
+1d10e6be843f09b9,98910,Ibis El Jadida,3.0,"Service médiocre, manque de professionnalisme",service,service,,,
+5b4e37b7680cdb3d,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,6.0,"Although the staff were very friendly, however, the service of the staff was very slow.",service,service,,,
+e629f1c0957f599d,278721,Ibis Tanger City Center,8.0,Très beau séjour Vraiment tout,,,,,
+321be3ee1f81d3f5,98917,Ibis Ouarzazate Centre,6.0,"Posizione comoda e ottima per girare la cittadina a piedi, il parcheggio ottimo dentro la struttura Il bagno abbastanza scadente con odore di fognatura che sale dalla doccia. Inoltre in stanza c'era la carta per il servizio lavanderia che per noi era necessario, ma alla reception ci hanno riferito che non offrono quel servizio, che era comunque a pagamento",service,service,,,
+1996f76cad139ad1,98911,Ibis Marrakech Centre Gare,9.0,"Hotel proche de la gare et de l'aéroport, moderne et très propre Parking pour l'hôtel et non payant ce qui est rare à Marrakech! RAS",,,,,
+29c96a9518c56ec8,98915,Ibis Meknès,7.0,"OK Zimmer weg von Strasse ok Das Auffüllen des Frühstückbuffets war schleppend, zu wenig Personal",,,,,
+8a42244d295e0093,98963,Ibis Casablanca City Center,10.0,Perfecta Todo fenómenal,,,,,
+89b1cbdd56a6a5ce,98913,Ibis Marrakech Palmeraie,3.0,Catastrophique l’ emplacement hôtel dégradé,,,,,
+d1eb80158e682369,98911,Ibis Marrakech Centre Gare,1.0,Poor hotel,,,,,
+6d9bcae86cfad8bf,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,9.0,Exelent séjour la petite oumaima de la réception exeptionel,,,,,
+ae92762130413899,98910,Ibis El Jadida,6.0,"Motorradtour Sichere Parkplätze für Motorräder Klimaanlage sehr schwach, Mängel im Badezimmer, Frühstück verbesserungsfähig und die Sauberkeit müsste verbessert werden",,,,,
+b539e40c98cfbccd,2659425,Ibis Casa Voyageurs,3.0,"j'ai bien aimé la position j'ai pas aimé la qualité de linge très ancien plein de l'usure dégueulasse, il donne un seule linge il faut l'utiliser pour la douche et le même pour le visage et le même  pour le reste de corps ( en plus j'ai glissé dans la salle de bain car il ya pas de tapis, linge tapis) au contraire de d'autres hôtels au même prix il dans 3 pièces aux bons conditions.",,,,,
+c2d471ffb817102f,98913,Ibis Marrakech Palmeraie,8.0,Bien Le service est très bien et surtout Karim de la réception il est très à l écoute et souriant,service,service,,,
+06e7c501251db578,2659425,Ibis Casa Voyageurs,5.0,good location very small room,"room, location","room, location",,,
+e2cc5904bab5c429,98915,Ibis Meknès,10.0,"Pulita e accogliente come tutti gli ibis La persona donna alla ricezione! Scorbutica,cafona! Se non la salutavo io non ti salutava.il giorno della partenza l’ho salutata ha risposto senza alzare lo sguardo ! Una cafona! Poi mi ha creato problemi al pagamento! Avevo i contanti lei pretendeva che pagassi con la carta che avevo dato in garanzia! In questo viaggio sono stato in molti alberghi prenotati con voi e nessuno mi ha chiesto una cosa del genere! Nemmeno l’anno scorso in alberghi ibis ! Forse non gli ero simpatico 🤣",,,,,
+c24419946ee5f7ab,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,"Sehr schönes Hotel Ein sehr schönes Hotel mit großem Garten,  in dem Pfaue und Hühner spazieren - so noch nicht erlebt! Das Personal ist sehr freundlich und bietet einen guten Service. Das Check-out war etwas chaotisch, aber sonst war alles super.",service,service,,,
+16a042cc08e25a58,98909,Ibis Fes,5.0,"Me esperaba algo más Pues destacaría la atención del personal. Fueron muy amables, aunque no dan solucion a todos los detalles. El baño muy pequeño, no funciona el aire acondicionado, mucha calor en la habitación y eso que estube solo.",,,,,
+949665ad42cb4184,98913,Ibis Marrakech Palmeraie,3.0,Pas grand chose Qualité/prix,,,,,
+b54864ac5c4ddaea,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,El cervicio 10/10 todos atentos habitaciones perfecta vestas ala pecina perfecto gracias to oumaima farnousse yahya a khrissi,,,,,
+852254c8e9b87662,98910,Ibis El Jadida,1.0,"à ne pas recommander RIEN Saleté partout 
+Malhonnêteté du serveur au bar",,,,,
+f41f3e6678bdd635,98913,Ibis Marrakech Palmeraie,8.0,Le calme et la tranquillité,,,,,
+e12b7a6dc6e09732,4596817,Aparthotel Adagio Premium Casablanca City Center,8.0,bien le professionnalisme la saleté des couloirs,,,,,
+65e7f1268d643d62,2659425,Ibis Casa Voyageurs,5.0,"I stayed 2 times. Once the broken things were fine. second time, all these were not operational. Flush wasn't working in the toilet, reading light was broken, hangers were broken. No water bottles, kettle or tea coffee provided in the room. hospitality",room,room,,,
+aa5303f3a88b9fac,11137374,Sofitel Agadir Royal Bay Resort,3.0,"l'emplacement Personnel impoli manque de tact et de courtoisie. On a suivi mon fils jusqu'au buffet du diner pour lui demander d'une façon désagréable s'il allait ""payer"" son diner alors que son père ne l'avait même encore pas rejoint et alors meme que notre fils (17ans) a informé que son père allait le rejoindre le gars a tout de même insister a ""se faire payer""!
+Idem au bar, le superviseur français était d'un arrogance inouïe !!
+Quant au séjour, on avait omis de placer le plateau de bienvenue et ils avaient du le réclamer pour le recevoir, la literie était molle et pas confortable du tout, sachant que mon mari était passé au Sofitel une semaine avant et là la chambre et literie étaient agréables.
+Je suis vraiement trés décue du Sofitel et pour l'avoir réservé pour mon mari et mon fils!! le rapport qualité/prix est juste pas à la hauteur de la prestation et du personnel. Un travail de fond doit etre fait, on va finir par boycotter le tourisme local si ca continue comme ça!",breakfast,,,,
+4672b62cc47fbb2c,7013110,Fairmont Taghazout Bay,10.0,Magnifique endroit Magnifique hôtel les jardins les restaurants le personnel tout était parfait !! Un petit coup de cœur pour notre adorable femme de ménage Chemay du bâtiment Amane juste adorable !! RAS,,,,,
+a2470c3fa8f251d7,98330,Mercure Nador Rif,8.0,"La vue, l emplacement Suite loin de l hôtel (il fallait passer par un parking souterrain pour rejoindre la piscine)
+L'accueil un peu limite (des jeunes qui discuter entre eux au lieu de nous accueillir  à la réception )",,,,,
+dc463612b80d904e,1668078,Sofitel Tamuda Bay Beach And Spa,10.0,"Une évasion dans le luxe Tout était exceptionnel,  un personnel accueillant et aimable,  les cuisiniers,  et Mlle Ferdaous,",,,,,
+491868007f10afd7,278721,Ibis Tanger City Center,7.0,"Generally, the hotel is somehow pleasant, but maintenance is a concern. Staff are so friendly and pleasant, location is great. Bathroom needs extensive maintenance, bed sheets need cleaning.","room, service, location","room, service, location",,,
+f9538eee2ed264d7,826279,Fairmont Royal Palm Marrakech,9.0,PERFECT !! Tout !,,,,,
+367e7a2bfd6142ae,2150446,Ibis Rabat Agdal,10.0,Everything I expected and I will stay there again when I’m in Rabat Good buffet breakfast with friendly staff All good,"service, breakfast","service, breakfast",,,
+dab9c3f5bff46084,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,10.0,"Serdecznie polecam! Fantastyczne położenie, miła obsługa, bardzo dobre śniadania.",,,,,
+c7fcbaef3e404435,98915,Ibis Meknès,5.0,pour un bref passage emplacement piscine non propre,,,,,
+a5f808c5a57de22e,3390177,Novotel Mohammedia,9.0,"Excellent Petit dej bon
+situation géographique : excellente Salon de réception très petit
+Communication de la responsable du  petit déj (j'ai payé par carte à l'hôtel le jour d'arrivée, pourtant elle a insisté à m'impliquer dans une affaire de communication avec la réception)",,,,,
+8526e0dd92169498,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,6.0,Bel emplacement mais le prix n'est surtout pas en rapport avec la qualité attendue. Surfait ! Déconnecté de la réalité des prix des établissements équivalents.,,,,,
+d14b1c8bbadb228d,98909,Ibis Fes,7.0,"The location right next to the train is indispensable for train reservations, the smaller restaurants across the street are great and the television in the rooms are massive. The water in the shower didn't get very warm / lacked pressure and you basically require a taxi to go anywhere of note in Fes (save the train)",location,"room, location",,,
+ee1ea6b5d5c85235,2659425,Ibis Casa Voyageurs,4.0,Perfectible L'emplacement Le personnels de l’accueil,,,,,
+eab7b7b1101f08a1,98909,Ibis Fes,7.0,Salle de bain,,,,,
+9a17d91f8ef3b8e4,2534441,Ibis Mohammedia,6.0,le personnel les repas ftour et shour a l occasion ramadan,,,,,
+32be923b5d3589f4,7013110,Fairmont Taghazout Bay,10.0,Everything was great about this hotel Simply Everything Simply Nothing,,,,,
+f9449fea3aff7e8b,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,Spectacular The stuff was very nice,,,,,
+8dac667e72e309fc,98822,Novotel Marrakech Hivernage,8.0,"Un peu cher pour la prestation La piscine, son entretien et sa déco. La literie laisse à desirer, lit brouillant",,,,,
+258b363d20a2bd20,5955374,Ibis Abdelmoumen Casa Centre,7.0,Ras La douche. Chambre trop petite. Pas assez propres. Les draps ne sont pas été changé pendant trois jours.,,,,,
+6ba4c6371c95b111,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,9.0,"Exceptional stay in heart of Marrakech The hotel offers exceptional facilities and provides a truly outstanding experience. The staff is highly attentive and goes above and beyond to ensure guest satisfaction. To be inclusive the Spa team, restaurant, fitness and valet parking service.
+
+Unique recognition goes to the front desk team, including Anas, the manager, as well as Laila, Oumaima, Yahaya, Abdelatif, Nadia, and Bader, for their exemplary service and unwavering commitment to excellence.
+
+A special highlight goes to the customer relations representative, Nadia, who was exceptionally sharp and redefined the very definition of customer service. From the first moment of checking in until the checkout, Nadia's attentiveness and warmth made the entire experience feel like home.","service, breakfast, pool, restaurant","service, breakfast, pool, restaurant",,,
+c9c6dc01716a7fae,98917,Ibis Ouarzazate Centre,7.0,"super hôtel, nous y reviendrons Le petit déjeuné était assez correct, 
+La piscine super
+le personnel très disponible et très gentil Les salles de bains méritent un rajeunissement mais c'est pas méchant",,,,,
+7307cc26a54f832e,98909,Ibis Fes,8.0,agréable surprise que fut ce séjour  dans un hôtel offrant un excellent rapport qualité/prix Un personnel accueillant et disponible/la piscine/le rapport qualité-prix néant,,,,,
+58bdb488eaac541a,278721,Ibis Tanger City Center,8.0,"Hôtel disposant d’un parking proche du centre. Du coup on peut tout faire à pied. J’ai demandé d’avoir 2 chambres qui soient communicantes, afin d’avoir un œil sur mes filles. Mais rien de dispo.",location,location,,,
+b1a81f2c26e439a3,98915,Ibis Meknès,5.0,bien le personnel vieillissement des équipements,,,,,
+611502b29b1896ba,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,9.0,"Agréable mais pas wow Accueil du personnel irréprochable, Lahcen nous a réservé un accueil très chaleureux et professionnel, il a su nous mettre à l’aise et je le remercie particulièrement. Les voituriers sont très gentils et serviables, le service du petit déjeuner sont également très professionnels et aimables. Les chambres ne sont pas digne d’un 5 étoiles, porte cassé, lavabo qui ne fonctionne pas correctement, coffre fort qui ne fonctionne pas . Chambres petites, balcon idem, il manque fer à repasser, les frigos sont vides .",service,service,,,
+89ccf97461af34b2,98208,Sofitel Marrakech Palais Impérial & Spa,10.0,"Confort,service et amabilité. Hôtel somptueux sans être guindé,on s'y sent à l'aise dès l'accueil.
+Personnel souriant, professionnel et à l'écoute de toutes vos demandes.
+Emplacement parfait dans le quartier chic de l'hivernage, à 15/20 minutes de marche de la typique place et des souks. Franchement....rien !",service,service,,,
+c9c1d44ced988fdc,98963,Ibis Casablanca City Center,7.0,Basic hotel Standaard hotel en je krijgt wat je verwacht. Ontbijt veel tegen. In de buurt van het hotel kan je veel lekkerder ontbijten. Het personeel komt niet heel vriendelijk over.,,,,,
+060fceb0b1e2978c,98913,Ibis Marrakech Palmeraie,8.0,"On a passer une bonne nuit dans cette hôtel, je tiens à remercier Mohamed qui étais à la réception  cars il nous à très bien accueillis très sérieux dans son travail merci à lui vraiment on a eu un accueil très chaleureux venant de lui, accueil irréprochable merci encore à lui.",,,,,
+2ab29dd713a6d88e,380040,Sofitel Casablanca Tour Blanche,9.0,"just the best hotel in casablanca the structure is amazing and the rooms are beautiful (especially the view) but what really makes the difference is the hotel staff. concierge, room service and bar staff are just amazing and always making you feel extremely welcome and taken care of.
+The duty manager, Mounia, is always extremely caring and available for any needs. After staying in several different hotels in Casablanca I can definitely say that Sofitel is the best one ever!","room, service","room, service, breakfast, location",,,
+e39e813897d5b4b1,11137374,Sofitel Agadir Royal Bay Resort,4.0,"Je ne reviendrai plus à cet hôtel Le petit déjeuner et l'emplacement La chambre 2114 n'est pas digne d'un 5 étoiles. Les meubles sont à rafraîchir et la climatisation ne fonctionnait pas. Il a fallu dormir avec la fenêtre ouverte .
+À la demande de changer de chambre, réponse négative car l'hôtel était complet.
+À la demande d'utiliser le spa ,encore une réponse négative pour manque d'espace, malgré le fait de réserver la veille. Je ne",pool,,,,
+201b9a2f74161380,640379,Mercure Quemado Al-Hoceima Resort,7.0,"Top Lage, darum hat mans ja nicht nötig. Sehr freundliche, ehrliche und hilfsbereite Mitarbeiter. Die gebaute Infrastruktur ist stark in die Jahre gekommen und es wird zu wenig für deren Instandhaltung unternommen. Eine Preisreduktion wäre angebracht.",,,,,
+d5627ea4e74ba5a0,278721,Ibis Tanger City Center,6.0,Pensez à réaménager les chambres Emplacement top Équipement trés ancien,,,,,
+b578e37133c50bae,2659425,Ibis Casa Voyageurs,8.0,"Le séjour fut irréprochable, accompagné d'un personnel souriant et d'un emplacement stratégique. L'emplacement est extraordinaire. Sa situation juste face à la gare et la possibilité de trouver facilement des taxis constituent des atouts déterminants. Le petit déjeuner pourrait être plus riche (fruits, petits fours)",,,,,
+1df2deb9fd2f63b9,98208,Sofitel Marrakech Palais Impérial & Spa,10.0,Vuelvo seguro Excelente el desayuno,,,,,
+076c6e22e7f20c5c,98911,Ibis Marrakech Centre Gare,8.0,"Trochę pleśni w łazience i śladów zużycia, ale Marrakech to nie Amsterdam. Jest dobrze.",,,,,
+4656374835afc4b4,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,6.0,"Bien grâce au prix à l'emplacement et au confort mais hôtel maintenant usé et dépassé Emplacement, petit déjeuner, thalasso dont massage très professionnel et efficace, pas équivoque. Prix correct mais il n'y a rien d'un 5 étoiles dans l'état où il est. Cet hôtel a pris 40 ans en 20 ans. Tout est vieux et fait sale (joints de salle de bain gris, ""décoration"", tommettes de plancher qui collent, peintures écaillées, douche inréglable (mettre des mitigeurs dans un pays qui manque d'eau) etc etc .., piscine non chauffée alors en février mars c'est juste glacé. Entièrement à restaurer et moderniser. Personnel plus poli qu'aimable, c'est une usine qui a mal vieilli !",,,,,
+745852efe6a93c33,98910,Ibis El Jadida,10.0,"L'emplacement face à la plage 
+L'accueil du personnel à la réception 
+Le buffet du petit déjeuner copieux 
+La propreté. Rien à dire",breakfast,breakfast,,,
+f06b31f6dc5f4b49,99053,Sofitel Rabat Jardin Des Roses,6.0,"Très moyen Personnel accueillant Est très ancien
+Trop cher pour ce que c’est",,,,,
+9c385144664c67cc,98208,Sofitel Marrakech Palais Impérial & Spa,9.0,"petit dej royal, service impeccable, cadre iddylique",service,service,,,
+caf1a72d91137235,98304,Novotel Casablanca City Center,10.0,"Magnifique L'accueil,la propriété des chambres et le service.",service,service,,,
+6d38d306bc0755b3,98913,Ibis Marrakech Palmeraie,2.0,Rien Tout,,,,,
+5d9b7d5b241e3b09,4596817,Aparthotel Adagio Premium Casablanca City Center,7.0,La position géographique Le rapport qualité prix,,,,,
+a9dcce889996d937,5955374,Ibis Abdelmoumen Casa Centre,7.0,"Le Monsieur qui travaille la nuit à la reception, gentil , poli et serviable 
+Hotel propre en general Les lits sont pas stables et pas confortables",service,service,,,
+a6485aa2f0bd9e81,98911,Ibis Marrakech Centre Gare,9.0,"L emplacement calme, les prestations correctes",,,,,
+aff33113c521fb91,98911,Ibis Marrakech Centre Gare,4.0,Rien,,,,,
+9c1097a87d004431,11137374,Sofitel Agadir Royal Bay Resort,2.0,"Un incident a gâché un séjour qui aurait pu être parfait Ce séjour au Sofitel Royal Bay avait tout pour être parfait, mais un incident inacceptable l'a entaché. Dommage... Attitude du personnel de la réception",,,,,
+1447c14a97a02cb6,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,4.0,"Emplacement Rapport qualité prix, établissement type « usine », service pas assez qualitatif par rapport au prix",service,service,,,
+3b088087933147a0,98304,Novotel Casablanca City Center,5.0,"Perfect location to round around the city, easy to walk to the touristic spot or other destination in the city, the room has a better view of the ocean as well. Toilet they kept in the other corner of the room and its hard to get the water inside, we had difficulties during our stay and informed them to arrange a bucket just for us, as a muslim its hard to deal with it.","room, location","room, cleanliness, location",,,
+407a1a5c365ffc82,99053,Sofitel Rabat Jardin Des Roses,9.0,Hotel was very nice and clean. Room  and bed was very comfy. Staff were very helpful and efficient. Breakfast buffet was excellent Special thanks to Adeel who was at the hotel guests relations desk. We were there for only one day he guided us and arranged the trip in which we managed to see the most of Rabat city. It was a lovely hotel would definitely like to come back . nothing,"room, service, breakfast, cleanliness","room, service, breakfast, cleanliness, location",,,
+7f51c13335a1ddbd,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,5.0,"Je retournerai plus là-bas…. je vais réserver cette hôtel parce que c’était  écrit Spa Le Picin c’est pas un vrai Spa , très petit …on peut pas aller profiter n’importe quel moment dans les bains chauds",pool,pool,,,
+129ac98f3c0d88b4,2150446,Ibis Rabat Agdal,5.0,Het was oke Het was schoon en bereikbaar je had taxi voor de deur treinstation met eten gelegenheden en wat winkels Je kon geen eten bestellen bij het inchecken was het druk sta je langer te wachten,,,,,
+9ec8b312bbcba43f,2150446,Ibis Rabat Agdal,10.0,tout rien,,,,,
+118894dcfb36cdf1,4596817,Aparthotel Adagio Premium Casablanca City Center,9.0,"Para repetir Habitación nueva, muy bien decorada y camps cómodas. La nevera estaba apagada.",,,,,
+ae0e4466d5cfa232,98917,Ibis Ouarzazate Centre,7.0,"Belle adresse Emplacement idéal ,proche de l’ensemble des adresses, belle piscine et ambiance très sympa Y avaient des travaux de rénovation après le séismes",,,,,
+840236012df63bb6,278721,Ibis Tanger City Center,4.0,"Onhygiënisch Ligging is prima. Dichtbij de boulevard Onze kamers waren niet schoongemaakt. Geen nieuwe lakens op ons bed, geen nieuwe handdoeken, geen toiletpapier wanneer deze op was en er mocht ook wel even gestofzuigd worden. We verbleven hier 9 nachten en na 5 keer aangegeven te hebben aan de receptie, hebben de schoonmakers nog nooit onze kamer schoongemaakt. We hebben dit 5 keer aangegeven bij de receptie en er werd ons verteld dat ze er niks aan konden doen en dit zouden doorgeven aan de schoonmakers. Nog steeds niks ervan gemerkt. We kregen van de dame genaamd ‘Rachida’ achter de receptie te horen dat we maar een slechte review moeten schrijven. We kregen het gevoel dat we niet serieus genomen werden. Ook het bordje dat je voor je deur moet hangen om de kamer schoon te maken hielp niet. Gesprek met manager aangevraagd. De manager benoemde dat hij mij mee ging nemen in de mail, nog steeds niks van gehoord.
+
+Wij komen hier nooit meer! Dus als je voor een hygiënisch hotel gaat, ga dan niet naar Ibis in Tanger!!",room,,,,
+a4e1df6ad3d9954f,5955374,Ibis Abdelmoumen Casa Centre,4.0,"The localisation They said that there is a private garage but they have only 8 or 9 places for the cars  and 3 places infront of the hotel , the room floor wasn't clean","room, cleanliness","room, cleanliness",,,
+238771e4fb4c7229,98917,Ibis Ouarzazate Centre,6.0,"très bien pour notre séjour d'un jour déjeuner correct, le souper",,,,,
+2ad93be61dea0be1,265250,Mövenpick Hotel Casablanca,10.0,"l accueil 
+la nourriture 
+la propreté des chambres 
+le 16 ème etage Rien",,,,,
+920a1ecc55f770ef,98911,Ibis Marrakech Centre Gare,5.0,"Hôtel ibis de Marrakech à éviter si possible. Rien Vétusté de l’hôtel.Double vitrage des fenêtres inefficaces .Le bruit est persistant toute la nuit,car l’hôtel est en plein centre-ville.Hotel sale et literie très dure ,La salle de pain est d’un autre âge et si vous prenez une douche l’eau ne s’évacue pas car le siphon est bouché,et l’eau arrive en petite quantité dans le pommeau de douche.Ascenseur vétuste .Petite déjeuner à fuir( croissant dure ,pain au chocolat dure comme du bois, jus d’orange chimique )",location,location,,,
+2baa7ba2a6a2d166,278721,Ibis Tanger City Center,5.0,"Passable Un bon emplacement L’équipement est médiocre 
+Pas d’isolation, il y’a du bruit 
+La douche n’est pas au top 
+L chauffage ne fonctionne pas",,,,,
+2c2930f87ae533a0,98961,Ibis Casablanca Sidi Maarouf,1.0,"rien la chambre n est pas propre, draps et serviettes tres usées ... mauvaise experience",,,,,
+8b4eb6932816c33c,98330,Mercure Nador Rif,7.0,"Agreeable, situation face a la mer ,brise marine le soir 😎 Pas de fer et planche en chambre et il fallait se rendre ds un local pas très adapte pour le faire soit meme",,,,,
+5b2765420c4640b3,98917,Ibis Ouarzazate Centre,7.0,"Bon rapport qualité-prix Tout le personnel est sympa, la chambre est confortable, la piscine est propre, distributeur et restaurants pas loin de l'hôtel Il devrait y avoir des espaces fumeurs dédiés car on sent la cigarette dès l'entrée de l'hôtel c'est très désagréable",,,,,
+987208b9d423429b,98917,Ibis Ouarzazate Centre,3.0,"If you are looking for a familiar chain hotel, this is not it Even though I booked through booking.com, when I tried to check in they clearly did not have my reservation, but we got a room anyway. The room that we got, the door was just open/unlocked. The bathroom was mouldy. The aircon was not very effective, and was very noisy, when we asked for help, they reduced the noise but the aircon still did not seem to 'cool' the room. Although the rooms had windows, the photos were deceptive, as the curtains are hung in a way that suggests the windows are larger, when in reality the curtains cover mostly wall, and one small window. 
+
+Overall, the experience was not what I had expected, given the standard of Ibis hotels I have stayed in elsewhere. I would not recommend this, as there were much nicer hotels elsewhere in Ouarzazate.",room,"room, service, cleanliness",,,
+e4d56c0a6d287e98,265250,Mövenpick Hotel Casablanca,10.0,La réception et les services de l’hôtel sont parfait je recommande cette hôtel à tout le monde,,,,,
+207ffd7c3596a9df,1633983,Banyan Tree Tamouda Bay,10.0,"""Enjoyed a wonderful stay in Morocco with professional staff, excellent meals, and a serene atmosphere."" Perfect villa in Morocco with excellent service. Clean property with regular service for a pleasant stay.","room, service, cleanliness","room, service, cleanliness",,,
+43cb3ab1b40f08a2,99053,Sofitel Rabat Jardin Des Roses,2.0,"Muy mal Nada Los servicios de las habitaciones son una vergüenza , súper antiguos e incómodos , el ruido de la calle , la habitación supuestamente era de luxe pero nos han dado las estándares con vista al aparcamiento !! Todo muy mal",,,,,
+38a85833a05186a7,2150446,Ibis Rabat Agdal,8.0,"Excellent emplacement, a coté de la gare Agdal rabat",,,,,
+429512adba8c8763,98238,Le Diwan Hotel Rabat - MGallery Collection,8.0,Accueil chaleureux et professionnel du personnel de réception agréable propre emplacement très bien,,,,,
+55051b27f00b3cad,98917,Ibis Ouarzazate Centre,3.0,"Meglio evitare Struttura esterna, piscina Fatiscente, prezzo servizi ristorazione, ospiti chiassosi senza nessun intervento del personale.",,,,,
+047a7069b6a97215,5955374,Ibis Abdelmoumen Casa Centre,7.0,All was good except the AC that was not available AC was not available and it was too hot in the room,room,room,,,
+28b9f5e2b41eb63e,278721,Ibis Tanger City Center,6.0,"Pasable para hacer turismo Bien situado, entre estación de tren y playa. Variedad de restaurantes en la zona. Ir en taxi al centro es barato.
+
+Personal muy amable y dispuesto. Todo lo demás, justito. Habitación pequeña (es normal, es un Ibis).
+Limpieza muy por encima, mejor no detenerse a mirar.
+Baño necesita una remodelación, olores por problemas de tuberías en nuestra habitación.
+Desayuno, poca variedad, pero correcto",,,,,
+a31e0e3c583f0c5d,1668078,Sofitel Tamuda Bay Beach And Spa,2.0,Not good The breakfast was incredible. The beach was clean and lovely. They were doing renos outside our room. I had to walk over paint covered plastic to get in my room. The air quality was not so good. Drills and ladders. Wasn’t very great for what we paid. They did give me 20% off after I complained but still not good and put a big damper on our days there.,"room, breakfast, cleanliness, location","room, service, breakfast, cleanliness, location, value",,,
+dbfa9f740da3006d,98238,Le Diwan Hotel Rabat - MGallery Collection,10.0,"The staff was nice and helpful, guest oriented. The room and the hotel in general was neat and clean. The location is great and the hotel is about 15 min walk away from most of the attractions on the city.","room, service, cleanliness, location","room, service, cleanliness, location",,,
+04ea29192756e77d,98911,Ibis Marrakech Centre Gare,3.0,Sunkigt. Trasig hiss. Fruktansvärt oljud från gatan. Dålig frukost.,,,,,
+93491b76b5fdf5b5,98822,Novotel Marrakech Hivernage,3.0,"Way too expensive for a backpacker, way below standard for a business traveler. Almost nothing is good about this Novotel, except for exterior appearance and location. Staff barely spoke during our interactions and wasn’t  friendly at all, breakfast starts at 7 which is useless for business people (one concierge said I could have at least a coffee and juice, but the next morning the other said “no, it’s closed until 7, no juice no coffee), rooms were smelly, particularly the bathrooms which were also a bit run down and mouldy.","service, breakfast, cleanliness, location, value","room, service, breakfast, location, value",,,
+7879aaa078e073ff,1668078,Sofitel Tamuda Bay Beach And Spa,1.0,"à EVITER pour ne pas gâcher vos vacances Localisation idéal Service médiocre
+Personnel peu aimable surtout manager qui n'est pas à l'écoute",service,service,,,
+bfaae4ad9c1da487,98913,Ibis Marrakech Palmeraie,1.0,Vraiment c’est de l’arnaque les chambres trop trop sales impossible de dormir tranquille vraiment dormir dans la voiture,,,,,
+9ed425bcedbbcedd,98910,Ibis El Jadida,1.0,Très mal,,,,,
+0fe6d562b7865b6e,98822,Novotel Marrakech Hivernage,9.0,"C’était propre et bon. 
+Hôtel propre",,,,,
+f6a854ce89f2e4bf,5955374,Ibis Abdelmoumen Casa Centre,3.0,Passable Beeaucoup de bruit et chere  le petit deuj Prix,,,,,
+57f04a9523700c3f,98915,Ibis Meknès,5.0,Emplacement État des chambres,,,,,
+c43449046b5102c2,2659425,Ibis Casa Voyageurs,7.0,Location and staff AC is so weak,"service, location","service, location",,,
+3774409706c8dc5f,2150446,Ibis Rabat Agdal,5.0,"Ok pour 1 nuit La literie Le personnel 
+Le buffet cher et pas fourni
+Le ménage (chambre qui sent le renfermé et la douche avec de l'eau stagnante )",breakfast,breakfast,,,
+e398ae8aa175084b,98304,Novotel Casablanca City Center,10.0,Accueil chaleureux enregistrement très rapide chambre propre.,,,,,
+c07f1f28310bb814,7013110,Fairmont Taghazout Bay,9.0,"A memorable stay When we arrived the staff said they are upgrading us to a suite which was nice of them. Upon arrival to the suite it had the most incredible views of the ocean which was very relaxing. The staff were very nice through out and we're there for every bit of help possible. The breakfast was like other big hotels however the staff made the difference and really looked after us. 
+
+The biggest difference between Fairmont and another big hotel was the staff, they even provided room service 2 times a day and came to close our curtains in the evening","room, service, breakfast","room, service, breakfast, location, value",,,
+5d39867b630eac79,2659425,Ibis Casa Voyageurs,8.0,prima,,,,,
+bd3950553efe6564,1004352,Ibis Casanearshore,10.0,"Idéal Je remercie le personnel 
+Mr Mehdi a la réception était tres gentille et professionnel 
+Le matelas tres confortable 
+La chambre était propre RAS",,,,,
+9741a938d557fc0f,98911,Ibis Marrakech Centre Gare,2.0,Not recommended Good location Customer service is terrible. I asked in advance to confirm my reservation and no one replied and the day of check in they took 2 hours to find the reservation. Then they cancelled my reservation in booking when we stayed in the hotel. The lift and the A/C were broken. definitely I won’t recommend this hotel,"service, location","service, location",,,
+39d1a8434fef82d5,98330,Mercure Nador Rif,1.0,"Locatie en daar is alles mee gezegd Personeel ,",,,,,
+e50cc4b1c29577ca,2150446,Ibis Rabat Agdal,1.0,"Very bad expérience Only the staff Rooms
+Price
+Activities","service, value","room, service, value",,,
+7217992920d92892,640379,Mercure Quemado Al-Hoceima Resort,3.0,Je reste sur ma faim Situation géographique L’accueil était médiocre et un personnel non qualifié avec un air hautain,,,,,
+78f81130e12e79df,5955374,Ibis Abdelmoumen Casa Centre,6.0,agradable para un par de noches la tranquilidad algo falta de limpieza,,,,,
+3ee9bdb806a0c252,98913,Ibis Marrakech Palmeraie,7.0,"Bon emplacement, bon rapport qualité prix, la propreté des chambres, femmes de ménages très à l’écoute, hôtes et hôtesses d’accueil sympathique. Morceaux de clores éparpillées tout au bord de la piscine et les galets manquants dans le fond de la piscine, ce qui rend dangereux l’utilisation de celle-ci. Blessures aux pieds et yeux des enfants très irrités à cause du clore.",,,,,
+1a693f41360426b7,640379,Mercure Quemado Al-Hoceima Resort,10.0,"The view was absolutely fantastic, and the staff, especially the reception guy, were incredibly friendly. Clear communication and excellent service made my stay truly enjoyable. Highly recommend!",service,service,,,
+7e6ce8b4abc4db57,2534441,Ibis Mohammedia,5.0,"The size AC was set at a high temp, it's not cooling. Thermostat in the room wasn't working. So you can't control the temp.
+The carpet is the hallways is smelly","room, cleanliness",room,,,
+5b225f53c3523ded,640379,Mercure Quemado Al-Hoceima Resort,10.0,La vue depuis la chambre est incroyable ! L’accueil est bon. La piscine de l’hôtel n’est pas très grande mais proximité immédiate de la mer avec accès depuis l’hôtel. Tout était parfait,,,,,
+215508f0dc96acd4,4596817,Aparthotel Adagio Premium Casablanca City Center,8.0,"Confort des chambres.
+Appartement spacieux et propre.
+Personnel accueillant. (Petit plus pour notre femme de chambre Nadia qui était serviable et disponible).
+Roof top piscine.",,,,,
+06ca2d92f895aa7c,98909,Ibis Fes,9.0,"L emplacement 
+Le personnel de l hôtel est très agréable 
+Un bon établissement 
+Petit déjeuner à découvrir par son choix varié",,,,,
+fa86ab298cf7eaa0,99053,Sofitel Rabat Jardin Des Roses,10.0,"Le cadre , le service, le personnel adorable egalement Rien",service,service,,,
+475c7a590883f2b1,2659425,Ibis Casa Voyageurs,9.0,"Personnels, l emplacement, qualité prix Au moins un distributeur d eau au niveau de la réception...",,,,,
+33aad74d2d6d5fdb,98208,Sofitel Marrakech Palais Impérial & Spa,9.0,Zalig,,,,,
+dd542ddee7403a81,826279,Fairmont Royal Palm Marrakech,8.0,"chambre, petits déjeuner, proximité du golf, piscine Malheureusement changement de responsable du restaurant. La qualité n'a pas suivi par rapport à l'année précédente.","breakfast, restaurant","breakfast, restaurant",,,
+379a78697730bc2d,1668078,Sofitel Tamuda Bay Beach And Spa,10.0,"Spectacular It was the most beautiful location, the breakfast selection was beyond words, the options were numerous, all different types of foods, beverages, as well as gluten free and dairy free options. Very impressive. As for the room and hotel itself, it was so clean, extremely well put together, the interior is gorgeous, the staff are so kind and the food was amazing.","room, service, breakfast, cleanliness, location","room, service, breakfast, cleanliness, location",,,
+1e06fd46c3d0e6c0,265250,Mövenpick Hotel Casablanca,7.0,De Roof verdieping restaurant met zwembad. Had graag nog een leuke bar gezien in het hotel waar dan ook gezelligheid met een drankje zou kunnen vinden.,"breakfast, restaurant","breakfast, restaurant",,,
+0c9b8d2b56eba902,1004352,Ibis Casanearshore,4.0,"Pessimo non consgilio La posizione non male . La pulizia della camera e la non professionalità della reception , camere piene di polvere e finestre chiuse , penso che non é un hotel piacevole da soggiornare . Meglio evitare",service,service,,,
+02e8feddf07a4daf,380040,Sofitel Casablanca Tour Blanche,1.0,أسوأ فندق خمسة نجوم سكنته طيلة 40 سنة، ماعدا سيدة كبيرة في السن كانت رائعة الافطار لابأس والمكان سيئ لم تكن الغرفة جاهزة وقت وصولنا العاشرة ليلا ورائحة المكان سيئة والممرات بالية والموقع مخنوق,,,,,
+2b8a437ed29d8ba8,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,"The hotel is very spacious near to everything, so calm , the rooms are very spacious and clean. Staff is so welcoming especially Lahsen who is very helpful and nice.","room, service, cleanliness","room, service, cleanliness",,,
+d3d61fbc23215f50,98909,Ibis Fes,6.0,Rapport qualité-prix à revoir,,,,,
+352ce239c9add98a,98822,Novotel Marrakech Hivernage,5.0,Good location but food was very limited Location The restaurant was only serving Pizza and burgers for the 2 nights we stayed. The breakfast was very limited. The beans were burnt and stuck to the saucepan.,"breakfast, location, restaurant","breakfast, location, restaurant",,,
+b5d0ad35497929a8,98304,Novotel Casablanca City Center,9.0,La mejor ubicación Lo mejor es el personal. Extremadamente amable! Y la ubicación. Al lado de la estación de trenes lo hace el lugar ideal para alojar. Cama muy cómoda! El hotel se nota un poco antiguo. Podría mejorar calidad de las habitaciones y amenities.,,,,,
+78f67e0b5721e04b,98347,Pullman Mazagan Royal Golf & Spa,7.0,"Un site parmi mes favoris L'espace, la propreté de la chambre. Mauvais réseau Wifi.",,,,,
+9c181d4b46e5e3d7,98913,Ibis Marrakech Palmeraie,3.0,"Je regrette d’avoir choisir Ibis Palmeraie L’emplacement et la vue de balcon Les équipements sont catastrophique,
+Douche cassée,
+Lit pas du tout propre,
+Séchoir n’existe pas,
+Les gobelets de plastique,
+Les serviettes sont salles,
+L’hôtel n’assume pas la responsabilité du parking.",,,,,
+0c560034083b66df,98345,Mercure Shéhérazade Rabat,9.0,"A la hauteur Le calme, le personnel sympathique, Trés propre",,,,,
+e308eb975089bc76,98915,Ibis Meknès,6.0,Déception. La dame n’avait pas les bonnes dates de ma réservation C’était bon et correct Manque de variété,,,,,
+e3f8d64f55a2f2e1,3390177,Novotel Mohammedia,2.0,Rien,,,,,
+114df115b591085f,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,"Es hat mir sehr gut gefallen, sehr entspannt 😍 Die Atmosphäre/Ruhe / Duft/ Personal im Hotel 🙃 Die duschen war viel Kalk und die Ecken nicht so sauber",,,,,
+97855ff99adb7cf4,2150446,Ibis Rabat Agdal,6.0,The air-condition was not working.  Calling the front desk but no answer.  The room was hot and couldn't sleep most of the night,room,room,,,
+f84405a3dea7c240,4596817,Aparthotel Adagio Premium Casablanca City Center,9.0,"Excellente expérience comme à chaque fois. Le personnel, les équipements, et le roof top. Attention à bien faire un Check par exemple des savons et champoings vides à notre arrivée.",,,,,
+c0f8d82c7bde51c9,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,Excellent clean & calm oasis away from the chaos. Very clean and calm oasis away from the chaos. Gym didn’t open until 6:30,"room, cleanliness","room, cleanliness",,,
+9a50b20e5d420091,98911,Ibis Marrakech Centre Gare,4.0,Équipements vieux et vétustes notamment la douche,,,,,
+ddea4e8913c573c2,3390177,Novotel Mohammedia,7.0,bon rapport qualité prix l’emplacement le confort du couchage pas de service de bagagerie,service,service,,,
+62f8c9f3b38bbe1c,99053,Sofitel Rabat Jardin Des Roses,10.0,"Excellent! We enjoyed our stay in the Sofitel Hotel. Hasna welcomed us very well, like she always does. We are here for the second time and will come back next year. Hasna made our stay very pleasant. Also the other staff at the reception answered all our questions. Furthermore we want to thank Malika for everything. And also Jamal during the breakfast sessions. We want to thank the whole staff at the breakfast, restaurant en swimming pool!","service, breakfast, pool, restaurant","room, service, breakfast, location, pool, restaurant",,,
+420f19f99e0cb705,5955374,Ibis Abdelmoumen Casa Centre,8.0,Assez bien,,,,,
+cd5256690a7e80e4,278721,Ibis Tanger City Center,10.0,Todo bien Todo Nada,,,,,
+fb2e22736d1fb2b6,98909,Ibis Fes,6.0,Hôtel à amélioré L emplacement est parfait L hôtel n est pas bien équipé,,,,,
+36d4a8632ddfeb9f,98915,Ibis Meknès,10.0,كانبغيكم بالزاف ❤️❤️ المكان جميل وهادىء وقريب من ماك وبيزا هت وكلش قريب مكناس جميلة اخذت فيها يومين ولاتفوتكم إفران بس باردة جداً والثلوج باقي لها اسبوعين الى 3 اسابيع تاريخ زيارتي كان 17/12/2023 سنابي mohd_611 كلشي مقبول ومرتب,,,,,
+d4076b8f5fa35b7b,98304,Novotel Casablanca City Center,7.0,L’emplacement parfaît pour se déplacer à pied tout est proche,,,,,
+284dd62d632cd065,278721,Ibis Tanger City Center,6.0,Location Beds,"room, location","room, location",,,
+ca9c12ea6e56c0af,98238,Le Diwan Hotel Rabat - MGallery Collection,10.0,The location: close to the center. The staff: everyone is very helpful and friendly Nothing,"service, location","service, location",,,
+fc672e4e19ee2162,2659425,Ibis Casa Voyageurs,9.0,"Once again, I can count on Ibis hotel.  The bed was comfortable, sheets were super clean and perfect location.","room, cleanliness, location","room, cleanliness, location",,,
+9e6afb7d28581945,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,"Super Accueil chaleureux par Oumaima et Zakaria !!
+Super sejour",,,,,
+b65895f869fb7e4a,11137374,Sofitel Agadir Royal Bay Resort,10.0,"Beautiful hotel , a little piece of heaven",,,,,
+6001723715b40618,98917,Ibis Ouarzazate Centre,7.0,"Endroit, le calme La literie",,,,,
+ca08789ed03661e4,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,"Un vrai moment de repos, on y retournera surement! Chambre très bien, propre et confortable. Plein d'options repas et petit dejeuner incroyable !
+Espaces extérieurs et de repos parfait, pensés pour pouvoir être au calme et sans se marcher dessus !! Léger pb d'insonorisation avec un enfant qui courait tous les matins dans la chambre du dessus",,,,,
+9493281f4fbd2363,98911,Ibis Marrakech Centre Gare,7.0,"Soggiorno di transito veloce, appena sufficiente. La posizione è comoda e i servizi sono standard Ibis. Buona colazione. Wi-Fi senza password ovunque. Stanze molto vecchie e usurate: lampadine bruciate, mobili precari o rotti. Stanza molto rumorosa per la via trafficata. Ricevuta una stanza fumatori senza preavviso, anche se non richiesta.",,,,,
+b5d094c53f046bb0,98963,Ibis Casablanca City Center,10.0,Personnel au Top RAS,,,,,
+b451908daeeee37f,98910,Ibis El Jadida,8.0,"Good value Excellent location near beach and Portuguese fort. 
+Staff, especially Asmaa was very helpful.","service, location, value","service, location, value",,,
+16cc34e5b6a91a90,278721,Ibis Tanger City Center,9.0,"Recomendable El desayuno, y que fue un lugar excelente para descansar no se escuchaba el ruido de la calle Es lejos del centro.",,,,,
+70a5d3a8ae13e02b,98208,Sofitel Marrakech Palais Impérial & Spa,9.0,"Stort værelse, lækker morgenmad, super pool område og godt at være solo-kvinde-rejsende på",pool,pool,,,
+d998cfe02262611a,98915,Ibis Meknès,2.0,"Je viens de reserver deux nuits à l’hôtel Ibis meknes dans le cadre d’un projet documentaire important. Malheureusement, j’ai été très déçue par l’accueil. La dame à la réception a fait preuve d’une attitude désagréable, impolie et inutilement agressive.
+
+C’est vraiment dommage, car l’établissement en lui-même est correct, mais l’expérience humaine laisse un goût amer. Je ne reviendrai pas après ces deux nuits",,,,,
+b009ba44e8d055a5,98913,Ibis Marrakech Palmeraie,1.0,Nothing It was freezing in my room no heat and front desk said they couldn't do anything just put a blanket on.  Room reaked of cigarettes 🚬. Smelted so bad.,room,room,,,
+3065be087c71bc5d,278721,Ibis Tanger City Center,6.0,"Emplacement à 5 min à pieds de la gare de train Chambre très chaude, la clim n'a pas rafraîchit l'air même allumée à température très basse. 3 ou 4 chaines seulement qui marchent sur la télé, avec une très mauvaise qualité d'image.",,,,,
+72c8d59820309f97,98913,Ibis Marrakech Palmeraie,10.0,"Je recommande cet hôtel Le parking été surveillé et gratuit
+le côté bar/restaurant que l’hôtel proposé le confort du lit","breakfast, restaurant","breakfast, restaurant",,,
+d389d1dfa2a04bf0,4596817,Aparthotel Adagio Premium Casablanca City Center,10.0,"une petite semaine sympa avec de bons souvenir. je conseille l’établissement l’emplacement. l’accueil chaleureux. 
+le calme. la gentillesse du personnel. tout était correct",,,,,
+e75a1bfa3e191426,98822,Novotel Marrakech Hivernage,7.0,"Hormis les petits suppléments, ça peut aller J’ai aimé la situation géographique, la piscine correcte, les transats correct Le problème c’est que j’ai réservé sur Booking pour un certain prix et arriver sur place le prix a augmenté et surtout quand j’ai rallongé pour une nuit, on me demande 50 € de plus ce qui n’est pas normal",,,,,
+0ca6dd9db0c41c33,98913,Ibis Marrakech Palmeraie,4.0,"Cet hôtel devrait être détaché de la franchise IBiS. Le niveau général de confort et de prestation est médiocre, beaucoup trop insuffisant pour être garder le label IBiS Difficultés de trouver une place de stationnement. Les chambres vieillissent mal et mériteraient quelques travaux de rénovation. L’établissement donne l’impression de tomber en ruine et d’avoir été abandonné par ses gestionnaires.",,,,,
+74e701419a2733ff,98913,Ibis Marrakech Palmeraie,7.0,"Buena La tranquilidad, la ubicación, la limpieza y el trato. Para mi gusto solo falta una tele más moderna donde puedas ver películas de netflix o premiuer video Que no tenga canales de deporte",,,,,
+e386359547b6d143,9005382,Fairmont Tazi Palace Tangier,9.0,"Ressourçant Séjour incroyable et si reposant.
+La décoration est très raffinée.
+Le personnel est aux petits soins.
+Vue magnifique sur Tanger.",,,,,
+3defd18b4e751c12,3390177,Novotel Mohammedia,7.0,Passable Piscine,,,,,
+30e751e999881e86,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,7.0,"Location Staff was not very attentive, hotel was not very clean and feeling outdated and a bit worn out.","room, service, cleanliness, location","room, service, cleanliness, location",,,
+ef7b674c627d4118,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,6.0,le buffet du petit dejeuner est tres bien sauf que des serveurs servent qlq uns par avance a d’autres hôtes qui sont a l’avance dans la file comme pour la table des oeufs l’odeur etait puante dans l’ascenceur,breakfast,breakfast,,,
+d3346d2690a6ead0,11137374,Sofitel Agadir Royal Bay Resort,10.0,Excellent experience can’t complain,,,,,
+f3522e9a03760f2f,826279,Fairmont Royal Palm Marrakech,9.0,"Stijlvolle en rustige golfvakantie Uitstekend ontbijt.
+Enorm vriendelijk en behulpzaam personeel.
+Italiaans restaurant: zeer lekker en stijlvol. 
+Prachtig domein, met veel waterpartijen. Verouderde, doorlegen ligbedden aan zwembad
+Libanees openlucht buffetrestaurant: luidruchtig, druk","breakfast, restaurant","breakfast, restaurant",,,
+bc35c8076d7f05f2,98915,Ibis Meknès,4.0,"The bed and the sheets weren’t that comfy or clean .. to mush dust on the blankets and we only had on blanket for two separate beds Wasn’t that clean, had to call for a second blanket no answer, they give me a key to a room that was already taken and I opened it and was this close to start a fight with the staff","room, service, cleanliness","room, service, cleanliness",,,
+ead2cef371446831,265250,Mövenpick Hotel Casablanca,5.0,Le personnel C’est inadmissible pour le prix payé et un 5 étoiles de ne pas avoir de Clim pendant le séjour,,,,,
+80d5dc08073f4e59,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,Dépaysement L’accueil l’espace piscine l’accès direct à la plage T’as,,,,,
+f12aa6d2811ac120,4596817,Aparthotel Adagio Premium Casablanca City Center,8.0,"L emplacement, propreté, rapport qualité prix, accès au parking. rien à signaler",,,,,
+ae9235b903012b7e,98208,Sofitel Marrakech Palais Impérial & Spa,6.0,Ola nao me deram o quarto que reservei e nao adiantou falar no hotel eles nao faziam questao de solucionar,,,,,
+1eefc5ec2fe9a898,4596817,Aparthotel Adagio Premium Casablanca City Center,8.0,Super séjour et personnel très souriant et professionnel! Leadership efficace… Un message spécial pour la femme de service Khadija très serviable et professionnelle. Aussi la deuxième Khadija à la réception. Les équipes au restaurant également sont très efficaces. Impressionnée par l’expérience client de l’entrée avec le monsieur à la porte jusqu’au réceptionniste et au personnel de service. Bravo! Dommage que le rooftop soit fermé mais je comprends que c’est pour l’amélioration. Il faut le signaler au client au check-in pour éviter les mauvaises surprises.,"service, breakfast, restaurant","service, breakfast, restaurant",,,
+5e26604da819b70a,2659425,Ibis Casa Voyageurs,8.0,L emplacement et les personnels Une petite odeur dans la chambre,,,,,
+ab4391a8f7d71519,8912158,Fairmont La Marina Rabat Sale Hotel,8.0,"Friendly staff, nice hotel The greek restaurant was not very good!! You would expect a much better restaurant and food at a Hotel like this.","service, breakfast, restaurant","service, breakfast, restaurant",,,
+da26b926a6033234,98347,Pullman Mazagan Royal Golf & Spa,9.0,Excellent location Everything Nothing,location,location,,,
+d54fa60d47dd1429,2659425,Ibis Casa Voyageurs,8.0,great value and great location with friendly staff great location right next to central station a lot of street noise and HVAC didn’t cool room entirely,"room, service, location, value","room, service, location, value",,,
+058cd3f668d163db,380040,Sofitel Casablanca Tour Blanche,8.0,"We were only there one night so the property did not have a chance to fix the problems I stated but The staff was amazing they went above and beyond to make our stay great. Lack of  menus they seem to have made the switch to a paperless environment which is great but as someone who is traveling by WiFi this was a problem. Pool environment was very unclean the handle going into the pool had so much rust build up it was actuality getting on my hand as I went in the pool other than the pool, the beautiful tub in the room took for ever to fill and was almost no hot water, the towel warming rack was already on and I did not know let's just say it was very hot.","room, service, pool","room, service, breakfast, location, pool",,,
+546c04adffbc58e2,98910,Ibis El Jadida,1.0,"Die Lage Das gesamte Hotel insbesondere der Pool- und Aussenbereich sind in keinster Weise nutzbar und extrem sanierun gsbedürftig. Man sieht, dass keine finanziellen MIttel zur Aufrechterhaltung der Ibis Qualität über Jahre investiert. Das gesamte Gebäude ist in einem extrem schlechten Zustand. Allein fegen und mit Farbe überstreichen reicht hier leider nicht. Im Pool schwimmt Vogelkot und einer Wasserzirkulation war nicht erkennbar. Die sanitären Räume und Duschen des Poolbereiches waren in einem extrem schlechten Zusatnd. Die Toiletten wurden über Jahre nicht gereinigt und waren voller Kot.",pool,pool,,,
+efc179e2ccb7d5d8,98912,Ibis Oujda,10.0,"Merci à accueil.du réceptionniste de vendredi soir  22 mars 2024 et ainsi que le réceptionniste mr Rachid de samedi et dimanche super accueil et le service étage très bien.
+Par contre je re dit encore une fois faut faffraichir cette hotel cela est pas la première fois que je vient dans cette hôtel.",service,service,,,
+9b11a7858f298963,98963,Ibis Casablanca City Center,8.0,Mahamad was very helpful,service,service,,,
+748571b80d3618cb,98911,Ibis Marrakech Centre Gare,8.0,"pratique 
+confortable 
+calme",,,,,
+fc208befd4487f30,826279,Fairmont Royal Palm Marrakech,10.0,"heerlijk alles was prachtig, zeer schoon. zeer vriendelijk personeel vakantie was te kort",,,,,
+6ecc71887bed8057,98910,Ibis El Jadida,4.0,Le personnel pas assez formé Petit déjeuner Pas assez de personnel,,,,,
+045a164c1806988d,98913,Ibis Marrakech Palmeraie,1.0,"J'aime pas pas des drap et aussi pas de nettoyage des chambres Piscine Chambre
+Stationnement 
+Propriétaire",,,,,
+a544149076ed4d34,98917,Ibis Ouarzazate Centre,10.0,Un très bon hôtel,,,,,
+79c9f016f65c6e56,98917,Ibis Ouarzazate Centre,10.0,"La piscine 
+L accueil 
+Propre",,,,,
+096849f6c122df7d,98910,Ibis El Jadida,7.0,Personnel très sympathique. Le personnel Les chambres ont vieilli. Les meubles doivent être renouvelé,,,,,
+86a9a619640ccc0b,1004352,Ibis Casanearshore,3.0,j'ai payé la totalité de l'hébergement sur bouking. et quand je fait l'enregistrement il m'ont demander de payé 120 DHS supplémentaire??? l'arnaque en 3 étoile...,,,,,
+b0a600b353c1eafd,98915,Ibis Meknès,8.0,Goed verblijf Beleefd personeel altijd,,,,,
+a891ab629ecb19cb,278721,Ibis Tanger City Center,5.0,"les lits sont très fragiles, faut penser à les changer",,,,,
+edf80c35b7c7263b,98911,Ibis Marrakech Centre Gare,6.0,"Very convenient for us, comfortable but improvements required Great shower and comfy bed Mould in shower. Breakfast OK but nothing special","room, breakfast","room, breakfast",,,
+c8c915410c610686,3390177,Novotel Mohammedia,9.0,Tout La salle de réception petite,,,,,
+cf5891f658f7800f,99053,Sofitel Rabat Jardin Des Roses,10.0,Tout était parfait chaleureux remerciements à mme hasna pour son intérêt,,,,,
+b660e4a03239a407,278721,Ibis Tanger City Center,8.0,La piscine n'était pas très propre,,,,,
+ee1c65434cc48a6c,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,7.0,"Great location lovely sea view ,needs updating not really worth the money excellent location , lovely sea view cooked part of the breakfast wasn’t very good, the restaurant on the sea front , we waited ages , and very disinterested staff , food was nice though , hotel looks tired","service, breakfast, location, value, restaurant","room, service, breakfast, location, value, restaurant",,,
+372f5722602f79d2,5955374,Ibis Abdelmoumen Casa Centre,7.0,"Quarto extremamente quente, ao tentar ligar o ar condicionado somente piorou. Posteriormente foi informado pelo recepcionista que era somente o aquecedor que funcionava, ou seja, estava esquentando mais ainda o quarto. Por fim o quarto estava inabitável e o atendente ofereceu (após pedido) um novo quarto porém duplo",,,,,
+7355b210fb779fd5,5955374,Ibis Abdelmoumen Casa Centre,9.0,Bien,,,,,
+2ece2b2a7d6a28e3,265250,Mövenpick Hotel Casablanca,10.0,RAS Tout Les repas,,,,,
+b905cb2451a2f6d5,98913,Ibis Marrakech Palmeraie,7.0,calme et tranquillité calme et situation géographique tout était parfait sauf la TV sans télécommande,,,,,
+12424230b28b0b9a,98911,Ibis Marrakech Centre Gare,8.0,"Adoramos a piscina,toda a area exterior muito bem cuidada e o atendimento bom, achamos que o pequeno almoço podia ser mais variado mas no entanto estava aceitável Nao gostamos da parte do elevador nao estar a funcionar, e achamos que a alcatifa dos corredores ja precisa de ser trocada",,,,,
+e803015b3182536e,3390177,Novotel Mohammedia,9.0,Voortreffelijk Locatie en hygiëne Niets,,,,,
+7de79edcacfd2581,98909,Ibis Fes,8.0,"Friendly Staff , Clean Facility and Great Location Noisy , not soundproofing to reduce the noise coming from the traffic .","room, service, cleanliness, location","room, service, cleanliness, location",,,
+3e925b12c4e9b2e7,640379,Mercure Quemado Al-Hoceima Resort,9.0,Magnifique 🤩,,,,,
+8b082a24a9da80e7,98915,Ibis Meknès,3.0,"Horrible à éviter L’emplacement. Cet hôtel est vraiment honteux et il nuit fortement à l’image du groupe Accor. Heureusement que j’y avais réservé qu’une nuit. 
+On l’a tout d’abord attribué une chambre qui n’avait même pas été faite. Ou il y avait encore des taches sur les draps des anciens occupants. 
+Puis j’ai eu droit à une autre chambre, qui était faites si on peut dire ça comme ça. 
+- une odeur dans les couloirs et dans les chambres horribles. 
+- la crasse dans le bac à douche, pas de pression, le robinet qui est pas adapté et qui fuit de partout, pas de poubelle dans la chambre. 
+- le sol est degueulasse, de la poussière, des miettes ou crottes de je ne sais quoi, 
+- j’ai même eu droit à des petits clous qui traînaient au sol, j’en ai trouvé 2, ce qui est très dangereux. 
+- des toiles d’araignées et des araignées un peu partout dans les angles. 
+- sans parler de l’état général du parquet, des murs, des carreaux de faïence qui manquent, de l’ampoule dans la douche qui pend, la poussière sur les cintres, les prises, les interrupteurs crasseux 🤮 
+Je ne sais pas qui fait le ménage dans cet hôtel et qui les supervise mais c’est relativement honteux de proposer une telle basse qualité de service.",service,,,,
+3ea5fedbf29a1373,265250,Mövenpick Hotel Casablanca,7.0,Bien,,,,,
+d8bb17519773942f,98822,Novotel Marrakech Hivernage,10.0,sentral og bra utsikt ja har ikke noe å klage,,,,,
+96496d414b319a4f,98963,Ibis Casablanca City Center,10.0,"joli hôtel bien située au centre ville proche à tous les commodités
+ce qui m'a vraiment touche la sympathie et le bon service de l'équipe réception ainsi que la propretés des chambres","service, location","service, location",,,
+13c7893c4576c135,98913,Ibis Marrakech Palmeraie,1.0,"rezalet merkezi olması personel çok kaba ve yavaş, booking üzerinden rezervasyonumuz olmasına rağmen yüksek fiyat  konaklatma yaptılar.",,,,,
+57435a09d85bc5c9,380040,Sofitel Casablanca Tour Blanche,1.0,"Déçu Suite de luxe: sol sale, lit tres dure indigne d’un 5 etoiles, on m’avait envoyé une personne a 3h du mat pour bricoller le lit avec des couettes .salle de bain se désintègre toute seule, fenetres mal sécurisées. J’ai signalé tout cela et on m’avait promis que quelqu’un allez me contacter mais que du pipo.
+
+Meme pas osé prendre le petit dej vu la qualité de la chambre.
+
+Je déconseille. Propreté 0",,,,,
+ee04e11b3080a4fc,3390177,Novotel Mohammedia,10.0,the top emplacement ras,,,,,
+bacb60ea3dd957ac,98913,Ibis Marrakech Palmeraie,10.0,C’est surtout le personnel et le réceptionniste qui était convenant avec nous,,,,,
+7c317d0c5823a2be,4596817,Aparthotel Adagio Premium Casablanca City Center,5.0,"Moyen : espace pour manger et regarder les matchs top, l’intérieur des appartements très moyen Rooftop pour regarder les matchs, manger c’est top et beau, pareil pour l’espace en bas pour petit dej… 
+Les espaces extérieurs pour manger sont magnifiques. L’intérieur des appartements l’est moins ( nécessite un petit rafraîchissement). les deux serveurs sénégalais gentils… Salon : canapé médiocre, pas du tout confortable.. salle de bain avec traces d’insalubrité, petites bêtes dans l’appartement, réceptionniste non diplomate, nous demande d’attendre qu’ils vérifient la chambre avant qu’on ne quitte l’hôtel. J’ai fait plusieurs hôtels sur Casablanca je n’ai jamais vu ça, faites vos vérifications de manière plus discrète… ou demandez une caution au cas où mais nous faire attendre des minutes pour aller vérifier la chambre avant qu’on ne puisse partir on s’est senti mal à l’aise.",,,,,
+d1f38c5af52e5832,278721,Ibis Tanger City Center,7.0,approximately,,,,,
+46b9439c5d889cb2,11137374,Sofitel Agadir Royal Bay Resort,9.0,"Best place to stay in agadir! Le bar terrasse sur la mer est exceptionnel! Hôtel magnifique, staff au top",service,service,,,
+3d8080c54a6b7c8d,278721,Ibis Tanger City Center,7.0,"Perfect for an overnight stay Good for a night, has all essentials and close to the train",,location,,,
+f0a4841b95ad976d,98909,Ibis Fes,5.0,J'ai réservé un lit double j'ai trouvé 2 lit séparé,,,,,
+1fbc1f1c09246333,98910,Ibis El Jadida,8.0,Schönes Hotel direkt am Meer. Schöne ruhige Lage direkt am Meer. Sauberes Zimmer. TV ohne deutsche Sender. Zustand der Fernsehanlage lässt zu Wünschen übrig.,,,,,
+78b2757775be823a,98822,Novotel Marrakech Hivernage,10.0,Buen hotel para trabajar tranquilo. El trato del personal es muy bueno! las habitaciones cómodas para trabajar! que ya no tienen servicio de habitaciónes!,,,,,
+a5ab8f9524922d0c,98909,Ibis Fes,1.0,"No hay parking incluido, no hay piscina Irme Cada vez que tenía que sacar el coche del parking del hotel tenía que dar dinero a un hombre grosero, en la oferta pone que hay parking incluido pero nada de eso. Y sin hablar de la piscina 1 semana sin poder bañarnos!! No tenían productos para limpiarla en pleno verano, la piscina se limpia dos meses antes no en pleno verano, bienvenidos al primer mundo",,,,,
+545f08ba7c35ddd1,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,1.0,Tout médiocre ! Surtout le service 😫,service,service,,,
+4874659be14fb6d4,2659425,Ibis Casa Voyageurs,5.0,Pas mal L’emplacement est génial et surtout le personnel très sympathique et respectueux Pas de douchettes dans les toilettes c’est dérangeant,,,,,
+e4af4532b198ec7f,98208,Sofitel Marrakech Palais Impérial & Spa,10.0,"Clean , safe , stylish Impressive landmark building
+
+True 5 star features 
+
+Delightful & courteous staff 
+
+Highly recommend Staff and kind and caring","room, service, cleanliness","room, service, cleanliness",,,
+094f9b3a57fde2d1,98963,Ibis Casablanca City Center,1.0,Bad breakfast service,"service, breakfast","service, breakfast",,,
+355863a1ed7794d7,265250,Mövenpick Hotel Casablanca,7.0,Comfortable miss something Clean Not other Movenpick facility’s,"room, cleanliness","room, cleanliness",,,
+f18421fedc2e269b,99053,Sofitel Rabat Jardin Des Roses,8.0,very elegant and discrete no complaints,,,,,
+077fd49cc4763a5a,2659425,Ibis Casa Voyageurs,9.0,"Great location close to train station and shops for all you need Great location just outside the train station, shops and cafes all around, also public transportation light rail etc. Staff are very helpful and friendly, we had to leave early to catch plane they let us have some coffee and pastries. Very spacious and clean room, comfortable bed and sheets and pillows. Great place to stay if you need to catch train to other places.","room, service, cleanliness, location","room, service, cleanliness, location, value",,,
+2da78b771888252d,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,"It felt like home, with the friendly staff and the excellent service throughout our stay. I absolutely loved the warm and family friendly atmosphere of the hotel. It truly felt like a home away from home. The service was impeccable, and the staff were always smiling and welcoming. Highly recommended for anyone looking for a cosy and relaxing place to stay ! Nothing",service,service,,,
+26475d1bd4721e1c,98304,Novotel Casablanca City Center,8.0,This hotel is a pretty good one. It’s clean. It’s located in the center of Casablanca. It’s right next to Medina and also Morocco Mall which is great if you plan to shop around. The facilities are a bit old but doable. Shared areas such as elevators are a bit old.,"room, cleanliness, location","room, cleanliness, location",,,
+adfe6e73b679e4b2,98911,Ibis Marrakech Centre Gare,8.0,Tout le staff est très gentil convivial mais la propreté des lits est médiocre Les Wc sont clines propres tout sauf les lits sont pas bien nettoyés Moyennement propre des cheveux dans les draps des taches de 🩸 sang c’était dégoûtant 🤢,service,,,,
+533ab599bbb75a50,98917,Ibis Ouarzazate Centre,9.0,"Ein gutes Hotel, Lage gut, Frühstück sehr gut und reichhaltig, in der Hotelbar kann man Alkohol kaufen. Die Klimaanlage im Zimmer kann als Heizung genutzt werden, was ende Dezember notwendig war. Parken vor der Unterkunft, ich kann das Hotel nur empfehlen.",,,,,
+1fe3f28ad3f15273,640379,Mercure Quemado Al-Hoceima Resort,6.0,"Bien mais pas suffisant au vu du standing énoncé La chambre était spacieuse et propre. Le balcon donne sur une belle vue (plage). Les parties communes de l’hôtel sont propres et bien décorées. Pas loin du petit port sympa pour se promener. L’hôtel est bien, mais il ne mérite pas ses étoiles sur plusieurs point (rapport qualité/prix). Le personnel n’est pas à la hauteur du service d’un standing mentionné (exception faite pour la personne gérant le parking et l’entrée). Le petit déjeuner reste très moyen (il y a du choix, mais pas de qualité, jus pas frais, café en machine , les horaires pas respectés…). Malgré la Clim, la chambre est relativement chaude avec la baie vitrée (j’imagine pas l’été …) et les balcons sont séparé par une toile, donc pas d’intimité si voisin de chambre. Enfin, on apprend sur place en le demandant que le jaccuzi ne marche pas. Dommage pour un hôtel spa , en novembre.","service, pool","service, breakfast, pool",,,
+80e456a53e8c656b,98909,Ibis Fes,8.0,La piscine le beau jardin le personnel une jeunesse sympathique souriante Le matelas était pas confortable,,,,,
+01e4a95b6513acc8,11137374,Sofitel Agadir Royal Bay Resort,8.0,Relaxed Moroccan trip The pool and public areas and very nice staff Rooms are a bit tired,"service, pool","service, pool",,,
+70d8f1bda6ca6818,278721,Ibis Tanger City Center,8.0,prima verblijf goede verwelkomen. goede services ontbijt was uitstekend. de legging is dichterbij de winkels en restaurants af en toe geen WiFi,,,,,
+879df1e9e03b440b,2659425,Ibis Casa Voyageurs,8.0,Excellent location.  Good place to stay a night if you have an early morning train to airport . The hotel had no character . Staff were unsure of the facalities in their hotel.,"service, location","service, location",,,
+70dcd694fb1b0a6b,98345,Mercure Shéhérazade Rabat,9.0,"Du l’accueil, aux chambres , petit déjeuner, tout était très bien . Personnel très gentils et agréables .",,,,,
+b9b1143221ca3f28,278721,Ibis Tanger City Center,10.0,Escapada a tanger La ubicación es perfecta. En general todo está bien. Un poco descuidado el hotel pero nada relevante,,,,,
+5ad16ce97dfb17a2,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,Amazing pool area,pool,pool,,,
+d278e22ab46657d9,98909,Ibis Fes,3.0,je  n attendis pas l hôtel s est dégradée pas de confort  les murs sale mal pas comme avant,,,,,
+8aa0926beb0a83a8,98963,Ibis Casablanca City Center,5.0,"Besser abschließen und das DND Schild raushängen, sonst könnte es böse Überraschungen geben. Die Lage und der Blick auf den Hafen. 
+Betten sind komfortabel. Badezimmer OK. Erst der vierte Versuch ein Zimmer zu bekommen war akzeptabel. 3 Zimmer zuvor waren bereits belegt. Eines mit Einzelbetten... 
+Wie muss man sich als Kunde fühlen, wenn jemand Fremdes mit einer Chipkarte einfach ins Zimmer kommt? Dafür dann gerade Mal eine Flasche Wasser als Entschädigung zu bekommen ist schon lächerlich. 
+Die Fenster waren ungeputzt und die Sicht nach draußen entsprechend vernebelt. Auch die Dusche hätte etwas Sorgfalt vertragen können, im Großen und Ganzen in Sachen Sauberkeit akzeptabel, aber weit weg vom europäischen Standard.",,pool,,,
+327558e53c29a882,5955374,Ibis Abdelmoumen Casa Centre,7.0,"Personnel à l'écoute, établissement propre et accueillant. Chambre côté rue bruyante. Petit-déjeuner décevant.",,,,,
+2e03031fd6fbf94b,98913,Ibis Marrakech Palmeraie,3.0,"Ibis Marrakech Rien Douche non apprécié.  L etat de l hitel est désuet.  Poussière dans la
+ chambre.  
+Pas de sèche cheveux dans la douche",,,,,
+d4b8dde3fe30a01a,640379,Mercure Quemado Al-Hoceima Resort,10.0,Top 100% Top fih kolchi top Top kolchi top,,,,,
+e4a7f6fd656f07f5,640379,Mercure Quemado Al-Hoceima Resort,8.0,"Bel hôtel, Les travaux",,,,,
+dca5a775c91e5f66,2534441,Ibis Mohammedia,6.0,le personnel a été au petit soin les bruits nuisibles la nuit.. on entend tout ce que font les voisins de chambre c’est désagréable lorsqu’on essaie de se reposer,,,,,
+a9eecbb85183e9f9,98963,Ibis Casablanca City Center,10.0,"Super Tout était parfait: le personnel aimable, les chambres confortables, le petit déjeuner au top
+Je n ai rien à redire.Merci  pour ce séjour Il manque juste un distributeur pour la dentifrice et autres comme dans les autres ibis.",,,,,
+fbf7be17f2020351,99053,Sofitel Rabat Jardin Des Roses,9.0,Inoubliable Personnel très serviable et professionnel,,,,,
+79d1ccc3be01922c,98909,Ibis Fes,4.0,La première chambre était vraiment très sombre après réclamation on a changé deuxième de chambre cette dernière a une odeur de fumée de cigarette insupportable Conseil ne jamais prendre de chambre a ibis fes,,,,,
+0849baec17b4d95a,1004352,Ibis Casanearshore,1.0,Nothing,,,,,
+9d88785059509de9,278721,Ibis Tanger City Center,7.0,"👍🏻 👍🏻 manque de coussins
+pas de changement des serviettes lors du nettoyage de la chambre",,,,,
+ec8b1059e649de9c,98963,Ibis Casablanca City Center,2.0,"No queue. When asked for extra towel I was first told its on the way, never arrived. Then I was told hotel is full they cannot provide an extra bath towel. The room itself was not very clean. Cheap you get what you pay for. No receipt provided for payment","room, cleanliness, value","room, cleanliness, value",,,
+b5ea134123cb12f6,2150446,Ibis Rabat Agdal,8.0,Établissement classe Accueil chaleureux,,,,,
+cfcf909b131690ed,98963,Ibis Casablanca City Center,9.0,The location,location,location,,,
+685c925b44d89846,640379,Mercure Quemado Al-Hoceima Resort,10.0,"Beau séjour La proximité de la plage, la piscine,le personnel accueillant et serviable 
+
+Le mélange de tout publics (locaux et européennes)
+Animation pour les enfants. Les chiens errants en groupe de 5 a proximité du passage pour aller a l appartement, lorsque l on revient de la ville (Le soir)...ça craint.
+
+Les personne en burqua qui viennent en chaussettes sans claquettes et qui plongent dans la piscine.
+Je ne trouve pas cela top pour l hygiène.
+Je précise que je n ai rien contre les femmes a burqa.",,,,,
+9fa1310707917c6e,98912,Ibis Oujda,7.0,"Tres bien, prix/qualite",,,,,
+dc1aebf90e50b184,1004352,Ibis Casanearshore,10.0,"Rapide efficace Tout !!!
+très bon rapport qualité prix Il manque un petit réfrigérateur dans la chambre ….",,,,,
+49364f6fa0083401,98208,Sofitel Marrakech Palais Impérial & Spa,3.0,J’ai très mal dormi car un chien qui aboyé toute la nuit Les produits de douche Une des piscines payantes et très chère pour y accéder 50 euros,,,,,
+89c2295a3564a875,2534441,Ibis Mohammedia,10.0,Le personnel en particulier Rim vraiment serviable adorable et tres gentille elle m'a facilité mon sejour .,,,,,
+1598ff9dfbdd0f55,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,"Ik geef een 10 omdat ik hulp heb gekregen vanuit Sofitel Marrakech met een probleem dat zich voordeed met de man van de receptie. Deze was zeer onbeleefd en geen Sofitel waardig.. Ik heb er mee staan discussiëren omdat mijn broer niet bij mij op kamer mocht wat gewoon toegelaten is. Deze man verdient het niet om bij Sofitel te werken, zelfs niet bij ibis! De oude sofitel is beter..",,,,,
+5c46238ecf2cd2dd,98304,Novotel Casablanca City Center,10.0,"Séjour confortable hôtel bien situé Le personnel était hyper sympathique avec nous.
+Equipe à l'écoute.
+Accueil, confort et propreté. RAS",,,,,
+9af9b4109d718288,11137374,Sofitel Agadir Royal Bay Resort,10.0,"Le personnel très accueillant et attentionné 
+Le petit déjeuner et le repas très variés",,,,,
+2186ff16b20e3f2a,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,"Super verblijf! Aanrader !! Kamer, zwembad, vriendelijk personeel",,,,,
+64c815e49be7c52c,98915,Ibis Meknès,8.0,vakantie was goed het weer was goed . Alles was goed,,,,,
+06b7eb2e72c3e4e2,98208,Sofitel Marrakech Palais Impérial & Spa,3.0,"Ok Location They changed our rooms thus forcing us to pay for our breakfast which was included in the room 
+So when they changed the room type then we had to pay for our breakfast which.","room, breakfast, location","room, breakfast, location",,,
+50e033250c8c878d,98913,Ibis Marrakech Palmeraie,4.0,La climatisation dans la chambre et l'emplacement de l'hotel Trop de visiteur à la piscine. La moquette du couloir pu et sale. Dommage pas de jus pressé le matin dans le pays de l'orange.,,,,,
+38d765f0d1a2a55d,640379,Mercure Quemado Al-Hoceima Resort,5.0,"Disappointing Stay – Not Worth the Price  We booked an apartment in this hotel thinking it would be a more premium exper The view Disappointing Stay – Not Worth the Price
+
+We booked an apartment in this hotel thinking it would be a more premium experience since it was more expensive than the standard rooms. Unfortunately, the moment we entered, we were shocked by how dirty it was — stains and oil on the sofa, floors clearly not cleaned. We asked to change the room, but every apartment they showed us was just as dirty. In the end, we had no choice but to downgrade to a standard room, which was cheaper, meaning we wasted money for nothing.
+
+The standard room wasn’t much better — no iron, no kettle, and for the price per night, that’s honestly ridiculous. The TV was outdated, and housekeeping never left towels after cleaning, so we had to go downstairs, ask for them, and then wait forever. On top of that, the key card kept getting deactivated, so we were constantly going back to reception to fix it.
+
+There were never enough beach towels either. We had to ask multiple times and search around the property just to find some.
+
+The only good thing about this hotel is the view. But overall, the experience was extremely frustrating. The management seems careless and unresponsive — they clearly don’t value guests or try to maintain any standard of service.","room, service, cleanliness, location, value","room, service, breakfast, cleanliness, location, value",,,
+a37b08ff82a50927,11137374,Sofitel Agadir Royal Bay Resort,10.0,Top Très bien Très bien,,,,,
+b75080860a8e7d85,3390177,Novotel Mohammedia,10.0,le confort la propreté et le calme,,,,,
+e11033e30bccad15,98347,Pullman Mazagan Royal Golf & Spa,6.0,L'emplacement et la bouffe Les équipements.. sanitaires..fuites d'eau,,,,,
+18e0f840cbcda8ee,98208,Sofitel Marrakech Palais Impérial & Spa,8.0,"Great stay The staff were amazing. special mention to Shema at reception, she was a star. Food was very good and pool was lovely. The view of the room was a pool but was slightly less private as it was on the same level as the pool so when siting on the balcony people public could see the balcony. We could not use the pool, it was only for diamond members but weren't informed about that.","room, service, breakfast, pool","room, service, breakfast, location, pool",,,
+ee2ae6573bb61bcb,640379,Mercure Quemado Al-Hoceima Resort,1.0,Die Zimmer sind eine Katastrophe alles verrostet Haare in der Badewanne und auf dem Bett gefunden alle Türen gingen schw Die Lage Es war dreckig verrostet vieles einfach kaputt 13 eingecheckt hatten noch ein extra Bett gebucht und bezahlt kam dann aber erst um 22:30 Uhr an WLAN hat nicht funktioniert,,,,,
+02564a7b4e4f6c8f,98304,Novotel Casablanca City Center,10.0,Super L’emplacement est bien situé faciliter pour ce garer Peut de serviette et une seul capsule à café alors qu’il y’a deux adulte selon eux ces comme ça pour toutes les chambre,,,,,
+4e7b7b236d391087,2659425,Ibis Casa Voyageurs,8.0,"Very handy to train station and restaurants The staff on check-in was not very welcoming, whereas on previous visit they were.","service, location","service, location",,,
+f11f3a8f5e62709a,11137374,Sofitel Agadir Royal Bay Resort,10.0,"Fabuleux Le personnel aux petits soins, le petit déjeuner varié et excellent, la literie et le confort des chambres, la propreté, le bord de mer, les restaurants de l’hôtel, tout. Rien",,,,,
+f904a92075e96c3c,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,9.0,"Great stay would do it again! The room was clean, staff were friendly, location was beautiful The sinks didnt drain well, water kept backing up in the sink and bathtub","room, service, cleanliness, location","room, service, cleanliness, location",,,
+2e04d524ed1bbc62,2659425,Ibis Casa Voyageurs,8.0,Volveré Me encantó el buffet estaba variado,breakfast,breakfast,,,
+1009992185743a3c,98911,Ibis Marrakech Centre Gare,1.0,Dirty hotel,"room, cleanliness","room, cleanliness",,,
+800b5ee25b4c6532,98915,Ibis Meknès,7.0,"Tout est ""MOYEN "" L’emplacement et le grand parking sécurisé .
+Le confort des lits. La vétusté des lieux 
+Le tarif de la nuitée qui n’est pas justifié .
+Tarifs exagérés pour la restauration et le bar.",,,,,
+b0be5f42c81fa665,98330,Mercure Nador Rif,9.0,Todo bien la verdad Todo irá bien 👍,,,,,
+0323cac295a53d0d,640379,Mercure Quemado Al-Hoceima Resort,6.0,"L’emplacement Les équipements, l’odeur ( surtout au parking), le rapport qualité /prix.",,,,,
+00ef8a9d0dae21da,2659425,Ibis Casa Voyageurs,8.0,"Fonctionnel, bien placé et personnel très accueillant",,,,,
+81b8322ccd3432d6,265250,Mövenpick Hotel Casablanca,10.0,"Value for money It was a pleasant stay, the staff were very helpful , particularly a lady called Iman. she was awesome .","service, value","service, value",,,
+6e3d60f2098091a7,2150446,Ibis Rabat Agdal,10.0,Personnel Restaurant & réception aimable et serviable,"breakfast, restaurant","breakfast, restaurant",,,
+9cd8eb3045a0d3be,98961,Ibis Casablanca Sidi Maarouf,1.0,"Don't stay in this hotel. My advice to everyone don't stay in this hotel.
+1- Staff at the reception are rude only Mr Yousif the best man.
+2- AC was no working on 22/3/2023 only fan and full of heat . 
+I asked the engineer and he is full of lying and even didn't want speak to me.
+3- the water at the shower look like water  from the river.
+Don't book.
+Absolutely rubbish hotel. 
+(ZERO ☆).
+4- I changed the hotel straight away. 
+5- no shops around.  Close one 15 min walk. 
+6- close to the bridge and noisy. 
+7- whatever they say good always other side.
+Dontttttttttttttt go to that hotel. Everything Rubbish.
+Management ZERO
+Engineering ZERO.
+AC ZERO. 
+Nothing good","room, service","room, service, cleanliness, location",,,
+48c9af6f4641cf3d,265250,Mövenpick Hotel Casablanca,10.0,Merci Mehdi et Fatima et Mohammed Tout est bien Tout est bien,,,,,
+c736d2d572ce2abb,98822,Novotel Marrakech Hivernage,3.0,slechte matras ontbijt douche/toilet,,,,,
+32c76da2ffeeff6f,2534441,Ibis Mohammedia,7.0,Calm A great welcome from the reception No issue,service,service,,,
+bcb6a60e15bb56b8,98238,Le Diwan Hotel Rabat - MGallery Collection,4.0,"It's an old-fashioned four-star hotel. The interior was nice. There's construction going on in the hotel from 10 to 6. But the noise started early, around 9:30am. I called the front desk but the noise kept going. At 9:50 I called again. The staff emphasized that the construction starts at 10, as if it could justify the fact that it wasn't even 10 yet! I was neither impressed nor satisfied with the service.","room, service","room, service",,,
+47c0c55dea197efa,4596817,Aparthotel Adagio Premium Casablanca City Center,7.0,sympa propreté et confort insonorisation fenêtre chambre / petit bassin d’eau / pas de transat,,,,,
+8bc43ea6f1044765,98238,Le Diwan Hotel Rabat - MGallery Collection,10.0,"merci à mr Salah pour le meilleur service, l’hôtel est tres propre et le servir est excellent nous avons eu une grande S merci à mr Salah pour le meilleur service, l’hôtel est tres propre et le servir est excellent nous avons eu une grande Suite , Salah était à notre écoute et aux petits soin je tiens à le remercier pour son exceptionnel service",service,service,,,
+ea3f2340843eb1c2,278721,Ibis Tanger City Center,9.0,Gewoon een prima hotel Locatie en vriendelijkheid Een klein beetje gedateerd,,,,,
+718ad9fac1ca8e84,4596817,Aparthotel Adagio Premium Casablanca City Center,8.0,"Nice location, good value for money. Staff very helpful and friendly. People very friendly and helpful Nothing","service, location, value","service, location, value",,,
+d141c24dea176277,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,7.0,"Lahcen, responsable du service client, a fait preuve d'un grand professionnalisme, d'une écoute attentive et d'une réactivité remarquable. De même, l'équipe du restaurant se distingue par son professionnalisme, son sourire et son attention constante envers les clients. La qualité de la literie dans un hôtel cinq étoiles de luxe nécessite une amélioration, car elle n'est pas du tout confortable. De plus, le personnel du snack manque de formation, ce qui ne correspond pas au standard attendu dans un établissement de cette catégorie.
+Lorsque l'on choisit un hôtel Movenpick, on s'attend à un niveau de propreté et d'entretien de base, incluant la maintenance des infrastructures telles que les couloirs où la peinture s'écaille et les portes de salle de bain mal posées.","service, breakfast, restaurant","service, breakfast, restaurant",,,
+ec90c72d5e1406da,2659425,Ibis Casa Voyageurs,5.0,"Si può trovare di meglio Posizione comoda per chi deve viaggiare dalla stazione di casa voyager Letti durissimi, cuscini come pietre, alzati tutti il giorno dopo con mal di schiena, camera rumorosa insonorizzazione molto bassa",,,,,
+c35e370d0b343fbc,640379,Mercure Quemado Al-Hoceima Resort,10.0,"Excellent! Friendly and helpful staff, good food, perfect location. Me and my teenage son had a perfect experience! nothing","service, breakfast, location","service, breakfast, location",,,
+1b9bc7f4d192f918,278721,Ibis Tanger City Center,10.0,parfait confort propreté le lit et la chambre,,,,,
+6a3bb8b31461cea0,98345,Mercure Shéhérazade Rabat,8.0,Fin frukost. Kunde  bjuda in dotter med sambo på frukost mot betalning Utsikten,,,,,
+cd0197260636bdad,98911,Ibis Marrakech Centre Gare,9.0,Très bien Les personnes de l'accueil Rien,,,,,
+446d2141d7a89fb0,278721,Ibis Tanger City Center,1.0,Rien Manque de propreté,,,,,
+492cc4b5296429da,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,6.0,"Big, clean and comfy, great location, but not many kids for the kids, and slow servie. The big pool was great and clean, the hotel has lots of space, the rooms are big, beds are big, and the location is great! The beach restaurant and section was ideal for the kids too, just across the road from the hotel. The staff were really friendly too, especially to the kiddos, and ther'es a spa on site, winner! The little pool for the kids was riddled algae when we first turned up, and after they cleaned it that night, the cleans were still pretty neglected. Also, the place is a little tired and could do with a little freshen up from the 60s. Lastly, although the staff were really friendly, the service was pretty slow.","room, service, breakfast, cleanliness, location, pool, restaurant","room, service, breakfast, cleanliness, location, pool, restaurant",,,
+8922c7b884b1fd17,98911,Ibis Marrakech Centre Gare,2.0,Mediocre Petit déjeuner était bon Tous,,,,,
+3d96b1d0c0bab770,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,7.0,Valido La semplicità di Accor La doccia,,,,,
+73462a8881f31297,98911,Ibis Marrakech Centre Gare,1.0,They will.never give you the room you have already booked Bad service never book again and not clean staff bad,"room, service, cleanliness","room, service, cleanliness",,,
+f42ccc07c014e327,98911,Ibis Marrakech Centre Gare,1.0,"A part l'emplacement rien du tout Dejà au check in je paie un prix superieur à celui indiqué sur booking sous pretexte qu'il y a des taxes alors que les taxes etaient comprises dans le prix de la reservation.
+La chambre qui m'a ete attribué 125 donnait sur la cuisine et les extincteurs etait trop bruyants.
+Ensuite la souris sur le gateau c'est une vrai souris ou un rat au niveau du ventilateur de la clim. Cetait trooop on dirait une 3 eme personne avec nois dans la chambre dormant dans la cave à clim!! Un technicien est arrivé il a confirmé l'existance d'un truc ....je precise que jetais 1 er etage au dessous de la cuisine!!!
+Le monsieur à la reception me dit qu il ne peut rien faire pour moi que cest impossible qu il me trouve une chambre. Je demande un remboursement il refuse!!! Et me donne une autre chambre finalement collé au moteur de l'assenceur!! Une vrai catastrophe je n'ai pas dormi tte la nuit on dirait que cetait fait expré! Jai pas dormi et je me suis barré à 6h du matin!! Je deconseille",service,,,,
+9f5e4bee492ae2d3,2659425,Ibis Casa Voyageurs,7.0,Le café au petit déjeuner devient imbuvable. Chicorée ? Mauvaise qualité ? Lyophilisé ?,,,,,
+3944c7992abe8a62,98911,Ibis Marrakech Centre Gare,8.0,"All in all, very convenient location for onward travel across Morocco and very reliable Breakfast was wide range of intercontinental, hotel was very well kept and in PERFECT location for train and coach station being next door
+
+Ibis hotel is probably one of the most reliable hotels worldwide for consistency and stayed with them in other countries aswell Unfortunately the noise levels from the traffic and road safety outside the hotel which was outside of hotels control and jurisdiction, but no faults with the actual hotel itself and just it's surroundings outside of its control","room, breakfast, location","room, service, breakfast, location",,,
+194c3debc84e6bac,278721,Ibis Tanger City Center,10.0,Super L’emplacement etait super. Belle vue de la chambre. Le personnel etait toujours disponible et accomodanr.,,,,,
+cacb421afafcafc4,98911,Ibis Marrakech Centre Gare,8.0,"La proximité de la gare,  pas loin du centre ville,  prix raisonnable",location,location,,,
+5b47a58645836492,98208,Sofitel Marrakech Palais Impérial & Spa,10.0,"Sauna Andy steam bath While it’s 5 star hotel they don’t allow you to use sauna and gym 
+The hotel ask for separate payment",,,,,
+e557656a37e92ec4,5955374,Ibis Abdelmoumen Casa Centre,7.0,La propreté Le parking été très petit et le personnel est mal accueillant.,,,,,
+f188a58a86771bad,98304,Novotel Casablanca City Center,10.0,Sehr zentral Die Schlafsofas waren nicht so ok,,,,,
+476ce12849eb907d,8912158,Fairmont La Marina Rabat Sale Hotel,6.0,"L’emplacement de l’hôtel,son architecture. J’ai été extrêmement déçu par la gestion de mon séjour dans cet établissement. Le personnel s’est montré incompétent et totalement en inadéquation avec le standing attendu d’un hôtel de cette catégorie.
+
+Une situation inacceptable s’est produite lors du check-out : malgré le fait que l’intégralité de mon séjour avait été réglée à l’avance via Booking, la réception m’a exigé un second paiement, invoquant un prétendu problème de communication avec la plateforme. L’hôtel a finalement reconnu son erreur, mais à ce jour — plus d’une semaine plus tard — je n’ai toujours pas été remboursé du paiement en doublon.
+
+Cette négligence m’a causé un préjudice financier, un stress inutile et une perte de temps. Je considère qu’un dédommagement est pleinement justifié pour compenser la gêne occasionnée, en plus du remboursement immédiat du montant indûment prélevé.",,,,,
+c8372e1efd76ecbc,98910,Ibis El Jadida,4.0,"L'emplacement Rapport qualité prix 
+Propreté 
+Équipement",,,,,
+4a07f123010e32da,98913,Ibis Marrakech Palmeraie,9.0,Very helpful staff.,service,service,,,
+fe0770e9122fcf64,5955374,Ibis Abdelmoumen Casa Centre,1.0,"Je n’ai pas dormi de la nuit. Les chambres n’ont pas été préparé.
+Le ménage n’était pas fait.
+Les serviettes et le papier de toilette manquent dans les chambres.
+Des erreurs ont été commises sur les chambres",,,,,
+cfc60decaf8c8ac4,98911,Ibis Marrakech Centre Gare,7.0,"Idéale pour séjourner à Marrakech Bel hôtel avec personnels accueillant, également bien situé Petit problème de climatisation, il faisait très chaud dans les chambres",,,,,
+3a2c5f70df47e267,265250,Mövenpick Hotel Casablanca,9.0,"Great hotel for a short stay in Casablanca Nice, spacious and good location Breakfast selection was a bit poor - would have preferred more choices and fresher juices","room, breakfast, location","room, breakfast, location",,,
+3512932035022cd5,98534,"Marrakech Riads, Angsana Heritage Collection",10.0,"Beautiful interior, helpful staff The excellent service started at the reception and went all the way through to the cleaning personnel",service,service,,,
+4bf99c386d173797,98238,Le Diwan Hotel Rabat - MGallery Collection,7.0,Verouderd,,,,,
+d49bc30f0918f0a3,98963,Ibis Casablanca City Center,4.0,The breakfast is the same every morning. The location There is no water kettle or electric kettle not included,"breakfast, location","breakfast, location",,,
+eeab299c1623bffc,98909,Ibis Fes,9.0,Ouii,,,,,
+aa09c9cef86eee97,2150446,Ibis Rabat Agdal,5.0,Proximity La femme de chambre a ouvert la porte le matin alors que nous dormions toujours 👎👎👎👎,,,,,
+fc57c7e170dcffaa,374950,Sofitel Agadir Thalassa Sea & Spa,9.0,"Parfait Le confort, la beauté du lieu, la tranquillité",,,,,
+73d924bdeac5e209,2659425,Ibis Casa Voyageurs,8.0,"Nettes Ibis Hotel direkt am Bahnhof Casa Voyageurs. Freundliches Personal, moderne und saubere Zimmer, solides Frühstück.",,,,,
+9c5fef1ad0364157,265250,Mövenpick Hotel Casablanca,7.0,Overall a pleasant stay with staff being very helpful Facilities were very good Maybe have better showers with more water pressure,service,"room, service",,,
+a5b0e5d8052c993b,98909,Ibis Fes,10.0,Bien placé calme Rien,,,,,
+8c2e5bf04af52a62,98304,Novotel Casablanca City Center,7.0,Great 😀 Bit shabby,,,,,
+db11a8485447513c,640379,Mercure Quemado Al-Hoceima Resort,3.0,L hotel s est nettement degradé,,,,,
+6f31ff6dd0d5be9a,98963,Ibis Casablanca City Center,9.0,"Chambre propre, personnel sympathique et accueillant.
+Un grand merci à la femme de chambre Assia, très gentille et serviable.",,,,,
+4cfa0de8ad6c8831,265250,Mövenpick Hotel Casablanca,9.0,Everything Nothing,,,,,
+4d82259e40e1adbf,4596817,Aparthotel Adagio Premium Casablanca City Center,10.0,"Excellent séjour ! L'accueil, la propreté, la décoration soignée, l'amabilité et la disponibilité du personnel de réception ainsi que la sécurité. Nous étions à Casablanca pour un court séjour et nous avons apprécié cette halte. Le personnel a aussi fait la promotion des autres services, salles de réunion etc de manière très professionnelle. Rien",,,,,
+7c65bc8541a7013e,98917,Ibis Ouarzazate Centre,8.0,"Séjour agréable Le calme,la propreté et le personnel très gentil Rien",,,,,
+1cf064540e0b2acb,2659425,Ibis Casa Voyageurs,9.0,tranquile déjeuner accés parking,,,,,
+04800fbaa3c25095,98915,Ibis Meknès,1.0,"Insinuer que j’ai volé des serviettes au point où j’ai vidé mes valises devant le responsable et que j’ai décidé de quit La proximité du centre - et encore vu le prix des taxis très peu cher. Autant être excentré L’hygiène de la chambre 
+Le lavabo moisi / il suffit de mettre de l’eau de javel et on retire la moisissure
+Réservé pour 6 nuits : tous les jours il faut remettre à jour le badge à l’accueil - méthode de contrôle des clients ??
+1 et jour pas de serviettes de toilettes donc pas de douche
+Je laisse un post It avec une demande de serviettes et relance l’accueil pour le lendemain 
+Mais pas de serviettes 1 jour sur 2 et le dernier soir on refuse de m’en donner 
+Motif : je les ai déjà eu et on fini par me dire vous les après prises ??",location,,,,
+312bb8951d6579e3,98911,Ibis Marrakech Centre Gare,7.0,"Le personnel très sympathique. Emplacement très pratique, facilement trouvable, juste à la gare ferrovière. Chambres et surtout sanitaires usagées.",,,,,
+85f1bc28c5e7bdb2,1668078,Sofitel Tamuda Bay Beach And Spa,10.0,"Incroyable calme L'accueil du personnel était parfaite ￼ Tout le personnel est extrêmement gentil. Ils sont à votre disposition attentionné. Le Sofitel est vraiment une référence mais ce qui fait le Hotel et le personnel. Le rapport qualité prix est parfait, le restaurant est excellent les installations parfaite merci a tous Rien, tout était parfait","breakfast, restaurant","breakfast, restaurant",,,
+09d05e4453c2e5bb,2534441,Ibis Mohammedia,7.0,Expérience d'un passager L'emplacement de l'hôtel et la propriété. L'odeur de l'alcool au hall de l'hôtel lors de ma rentrée la Nuit 🌃,,,,,
+af9413252ffa8845,640379,Mercure Quemado Al-Hoceima Resort,7.0,"Hotel tipo resort con magníficas vistas y tranquilidad para descansar. Es la cuarta vez que nos alojamos en este sitio y a nivel instalaciones, aunque se nota que ""va a menos"" por falta de mantenimiento (algo casi normalizado en Marruecos), aún se pueden considerar de bastante nivel. Las vistas impresionantes. El servicio de discoteca correcto. Intolerable e impresentable la actitud del personal de recepción. Había una chica y el que parecía su jefe, ni idea, da igual quienes fueran, el caso es que se negaron en redondo a llamar tres taxis para que nos recogieran (éramos un grupo grande) y llevarnos hasta la ciudad. 
+Da igual la calidad de un establecimiento si sus empleados no están a la altura y el precio que cobra ese resort es para tener personal amable y cualificado. Una pena. Nos fuimos con muy mal sabor de boca.",,,,,
+b35fd7472bd290a7,2150446,Ibis Rabat Agdal,7.0,"Personal agradable, defectos en el baño El personal de recepción La puerta de la ducha no cerraba bien, el secador estaba roto, enganchado con celo que se había despegado, y se pegaba a las manos. La tapa del lavabo no cerraba",,,,,
+958328b4a491aa62,98963,Ibis Casablanca City Center,6.0,J’eviterai Emplacement Personnel pas aimable,,,,,
+cbffcb89f2b6acfa,98912,Ibis Oujda,8.0,"Allt, förutom couscous. Den hade inte tagits tillräckligt mer ingrediencier och grönsaker. Smaken var mycket dåligt",,,,,
+dc3fd1025d98bbb4,98917,Ibis Ouarzazate Centre,8.0,Le personnel la clim fait beaucoup de bruit,,,,,
+dbd82624cb7ce56a,3390177,Novotel Mohammedia,10.0,"My stay was beautiful. I would love to visit again. The food was top notch and the staff were extra pleasant. They went above and beyond 
+ the call of duty to make our stay pleasurable.","service, breakfast","service, breakfast",,,
+903ecd5945942155,1633983,Banyan Tree Tamouda Bay,8.0,"A lot better than previous years. It was super clean, El Khardir & Al Hasna Kharaz from the housekeeping team always catered to our needs and consistently checked if we needed anything during our stay. The rooms were exceptionally clean and tidy. Rachida from the breakfast team was amazing, always finding ways to accommodate everyone's needs. We had two villas with a total of 10 people, and Rachida's leadership was impressive in the way she managed her team. Breakfast ran like clockwork, especially comparing to other departments. Room service was exceptionally slow, by the time the food arrived it was very cold.","room, service, breakfast, cleanliness","room, service, breakfast, cleanliness",,,
+49af7898bd89ff2d,640379,Mercure Quemado Al-Hoceima Resort,9.0,"A refaire La vue donne sur une magnifique plage paradisiaque, c’est orienté est du coup au petit matin ça fait un magnifique lever de soleil Le buffet du petit déjeuner mériterait un peu plus de variété",breakfast,breakfast,,,
+2a3ab6e4392c538b,98913,Ibis Marrakech Palmeraie,7.0,Piscina Baño pequeño,,,,,
+ec4dcbcfec50ba20,278721,Ibis Tanger City Center,8.0,Très bon accueil,,,,,
+1b1f7e126bef787e,2659425,Ibis Casa Voyageurs,10.0,Perfecto I would like to thank the man who was at the hotel reception on December 15 at 07:00 in the morning who ran 300 meters behind us in the rain to return the phone that we had forgotten at the hotel. I'm very sorry I didn't give you the tip you deserved but we will always appreciate it. Incredible gesture of a great person. Shukran.,service,service,,,
+eb34af3214163d6b,98909,Ibis Fes,10.0,Incroyable personnel au top Tout Rien,,,,,
+2912b8992fed7306,98963,Ibis Casablanca City Center,8.0,Good location and close to everything. Good location central easy to get around. Room is clean and comfortable. There’s no soundproof  as you can hear street noise late at night and you can hear someone pull the chair above your room.,"room, cleanliness, location","room, cleanliness, location",,,
+4d7c3c209ea511be,374950,Sofitel Agadir Thalassa Sea & Spa,10.0,"Un séjour absolument parfait au Sofitel Thalassa & Spa Agadir. 🌟
+Dès l’arrivée, l’accueil à la réception a été chaleureux, professionnel et efficace. Tout le personnel est aux petits soins, toujours souriant et attentif, ce qui fait vraiment la différence. L’hôtel est magnifique, agréable et très bien entretenu, avec une ambiance à la fois chic et reposante. Mention spéciale au spa et aux espaces détente qui invitent vraiment au bien-être. Une expérience inoubliable que je recommande vivement, bravo à toute l’équipe ! 👏",pool,pool,,,
+6781a2b12946db2d,640379,Mercure Quemado Al-Hoceima Resort,6.0,Bien Le personnel Ya pas de télévision Nv GNR,,,,,
+209341426217b4ab,2534441,Ibis Mohammedia,8.0,Calme emplacement Rien,,,,,
+3d365c19cf860ceb,640379,Mercure Quemado Al-Hoceima Resort,1.0,"Dålig upplevelse Utsikten Personalen är så sega, stressade, rummet var ostädat fläckar överallt dåligt med wifi badrummet är katastrof smutsigt inget sitter fast",,,,,
+ee2fae0d7a0161df,278721,Ibis Tanger City Center,6.0,"Calidad precio razonable La ubicacion y el desayuno. 
+El personal muy amable y eficiente Las camas duras , deteriorado el baño. Por Las ventanas entraba el ruido 
+de la calle .",,,,,
+0b362e48cae245cf,98917,Ibis Ouarzazate Centre,5.0,"Eine schlechte Entscheidung Das Standort war gut. Bett war bequem. Wenn es wäre nicht unser Lebensmittelvergiftung würde ich sagen dass es oke für eine Nacht ist und lohnt sich für den Preis. Die Spülung funktioniert sehr schlecht. Man musst sehr lang halten bis es geht. 
+Wir haben eine Lebensmittelvergiftung bekommen nachdem wir da einen Hamburger gegessen haben. Es hat unseren nächsten 2 Tagen geschadet.
+Die Personal war nicht so freundlich. Eine von denen hat die Zimmertür geöffnet ohne zu klopfen.
+Die Türen sind sehr alt und deswegen schwierig zum Öffnen und wir konnten sie nicht verschließen.
+Es war ein bisschen laut. Unser Zimmer hatte Fenster zur Straße und wir konnten viel hören von draußen.
+Wir haben nicht genug Handtücher - 1 kleines, dass wir teilen mussten und 2 Große.",,,,,
+0aaa6ea6164cd408,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,10.0,"Exceptionnel! Séjour parfait. Tout s’est merveilleusement bien passé pendant mon séjour. L’hôtel est excellent, tant par son confort que par la qualité des services proposés. Mais je tiens surtout à remercier chaleureusement Nadia, une personne remarquable qui a largement contribué à rendre ce séjour inoubliable 10/10.
+
+Accueillante, souriante et professionnelle, à l’écoute et toujours prête à aider, elle a su répondre à toutes nos demandes avec une efficacité et une gentillesse rares. 
+Nadia a été tout simplement exceptionnelle, un vrai pilier au sein de l’établissement. Elle incarne à elle seule l’esprit d’hospitalité et le sens du service haut de gamme.
+
+Je recommande cet hôtel les yeux fermés, en espérant que Nadia soit toujours là pour accueillir les prochains clients avec autant de bienveillance. Un grand merci à elle 🙏🏻",service,service,,,
+6aab011d5f49179f,5955374,Ibis Abdelmoumen Casa Centre,3.0,L’emplacement Petit parking au sous-sol que vous devez attendre le départ de quelqu’un pour trouver sa place ?!!! à casa?! Et en la présence de bébé?!,,,,,
+8b84466822031f23,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,2.0,"Slecht Ontbijt Hotel is vies, publieke ruimte en de kamers.
+Vlekken in bekleding, stofnesten in de luchtschachten, vies tapijt. 
+
+Kamers hebben een slecht centraal airco systeem, oftwel warme kamers.
+
+Dit is GEEN 5 sterren, er zijn veel 4 sterren hotels in de buurt die vele malen beter zijn. Op zijn minst koel en schoon.",,,,,
+fb0154f88038ef14,278721,Ibis Tanger City Center,6.0,"Personnel aimable et Situation géographique Politique de l'établissement de ne donner qu'une seule serviette par personne pour s'essuyer l'ensemble du corps et un seul oreiller uniquement
+Lavabo rouillé et table du lavabo fissuré",,,,,
+e8dd853a525baf56,9005382,Fairmont Tazi Palace Tangier,10.0,Precioso el ambiente la gente Todo perfecto,,,,,
+bb0e9243393e195a,11137374,Sofitel Agadir Royal Bay Resort,8.0,Séjour bien agréable Piscine non chauffée,,,,,
+495cf84c4d5981d4,640379,Mercure Quemado Al-Hoceima Resort,1.0,Catastrophique car que des problèmes pas de draps pas de serviette hygiène catastrophique état délabré Rien Tous,,,,,
+72bed5d948d7f737,278721,Ibis Tanger City Center,4.0,"Die Lage ist sehr günstig, wenn Sie mit dem Zug oder Bus zum Flughafen fahren. Nachts gab es ein schreckliches Geräusch, nicht von der Straße, sondern als ob etwas gegen die Fensterscheiben schlägt. Ich kann unter allen Bedingungen schlafen, aber hier bin sogar ich aufgewacht.",,,,,
+7ac94ad5767ca5a2,98911,Ibis Marrakech Centre Gare,1.0,"Personnel désagréable, petit déjeuner mediocre, chambre avec de la moisissure au plafond, bruit du boulevard",,,,,
+d40a78bd05af28cc,98347,Pullman Mazagan Royal Golf & Spa,9.0,"L'accueil 
+La chambre très propre 
+Le personnel souriant et disponible 
+Le petit déjeuner RIEN A SIGNALER",,,,,
+24f39c1376c8b9c0,98330,Mercure Nador Rif,4.0,"Pas content La piscine, l déjeuné, Les assesseur son hyper long.. j’en a deux. Dont un hors service quelque heur.. il javait un serveur qui m’a suivi tout mon séjour pour lui donner 5 étoile pour un augmentation —‘ tt comme pas possible pour une mâtiné. Les shampooings jamais rempli! Trop de bruit dans l’hôtel fin en tt cas pas vraiment une bonne experience! Clair et net la carte de chambre j’en ai demander 10x la carte se désactiver tt le temps. Et j’en passe",service,service,,,
+f3e6d9f3db451b68,5955374,Ibis Abdelmoumen Casa Centre,8.0,"Personnel très accueillant toujours le sourire, la jeune fille de l'accueil était vraiment d'une gentillesse. L'établissement est propre. Bon petit déjeuner. Très bonne établissement.",,,,,
+7ca22d49a83b6be1,640379,Mercure Quemado Al-Hoceima Resort,4.0,"Ne jamais partir hors saison a cause des travaux Personnel, proximité plage, vue de la chambre Il y avait des travaux salle de sport, piscine, spa fermé.
+Il y avait des travaux d’étanchéité, avec une odeur de plastique brûlé. Nous n’avons pas pu ouvrir la fenêtre et profiter de la terrasse.
+Très decu",pool,pool,,,
+63df8e1ad5a61955,98298,Le Médina Essaouira Thalassa Sea & Spa - MGallery Collection,8.0,"Nice hotel with ocean view but staff could use training Loved our nice clean room with terrace and ocean view. The hotel’s private beach area is on the ocean across the street from the hotel. Service and food were good at the beach cafe. Nice pool area in the hotel’s inner courtyard. Breakfast food and waiters were terrible. We had to wait a half hour or so for our room although we arrived after check in time. The worst experience was at checkout when first it took them awhile to figure out our bill, not sure why? We asked for a taxi and instead they called their own more expensive shuttle that was going to take 20-30 minutes to arrive. We did agree to that but saw another available taxi as we waited and got into that. In the meantime, one of the young women at the desk brought out a new invoice because they had made another mistake . Then a slightly older front desk women started arguing with the taxi driver while we waited in the blazing heat!! I was so angry! Instead of concerning herself with providing good customer service, she made sure their more expensive shuttle got the business. Unbelievable.","room, service, breakfast, cleanliness, location, value, pool","room, service, breakfast, cleanliness, location, value, pool, restaurant",,,
+520b198d50bc4579,1004352,Ibis Casanearshore,7.0,Le personnel est aimable Le manque de choix de restauration,,,,,
+3f7ea492fa875cf8,2534441,Ibis Mohammedia,2.0,Déçu Rien C’était très sale et surtout la moquette,,,,,
+86fb65a939d8e2f3,98911,Ibis Marrakech Centre Gare,4.0,"Ascenseur en panne, impossible de recevoir de la visite",,,,,
+d5cced01709f4265,98910,Ibis El Jadida,4.0,Not so good the staff need educating Nothing the swimming pool was not clean there wS no sunloungers only 4 I stayed 3 days as there was nowhere else with it being a poor city and some of the staff was not helpful at all but the view from my extra small room was nice The pool was dirty for 2 days then the last day they was cleaning it,"room, service, cleanliness, pool","room, service, breakfast, cleanliness, location, value, pool",,,
+9ec2b4d6a82d98a8,98913,Ibis Marrakech Palmeraie,1.0,"La façade. Tout est fait pour attirer le client. L'attitude du personnel, tres condescendant.Si ont est pas beau goss avec une blonde aux yeux bleus ont est traité avec dédain. Plus jamais",,,,,
+c4aca9b1d32d97d3,2659425,Ibis Casa Voyageurs,10.0,La propreté. service . l'emplacement Ras,service,service,,,
+783ee60b9422b4de,98238,Le Diwan Hotel Rabat - MGallery Collection,10.0,Bonjour  super bonne,,,,,
+e5d4fb7082bcf587,98347,Pullman Mazagan Royal Golf & Spa,9.0,"I will return and book in room over looking pool  stayed in 714  during second stay  excellent Pool fantastic only people in the pool in the morning, comfortable loungers and towel service was good.Rooms were variable had two stays 3 nights partial sea view front of hotel comfortable but aircon not working.Second room pool view far block room decor brighter and fabulous terrace to sit out in the evening aircon worked but room safe not working but did not bother us as only two nights on second stay stay.  The breakfast buffet was fabulous in terms of choice but special mention must go to breakfast staff .Front of house was a delight and took great care to make sure we had everything we needed .The omelet cooks both male and female and pancake cook were so friendly and produced excellent omelettes they were  fun to talk to and made sure our food was excellent. Can’t say enough about the frendly and attentive staff. Thank you. Nothing really spoilt ours stay .Constructively  as we had two different room with in 10 a ten day period to  ensure  all rooms are of the same basic standard a per check in  list for rooms would help to ensure quality assurance .","room, service, breakfast, pool","room, service, breakfast, cleanliness, location, value, pool, restaurant",,,
+02e5292292be588b,98347,Pullman Mazagan Royal Golf & Spa,9.0,Superbe séjour à deux pas du meilleur golf du pays Un lieu paisible avec un personnel au top. Un spécial big up à Khalil qui s’est occupé de nous avec une immense gentillesse. Le wifi est insuffisant,,,,,
+2114eb41f96c186a,98330,Mercure Nador Rif,8.0,"estancia muy flexibile, personal muy amable en todo momento desayuno fantastico! ubicación, esta a lado de un paseo muy bonito, aunque por la noche no es aconsejable Al principio teníamos un apartamento, no cumplía con la expectativa y rápidamente lo cambiaron a una suite.",,,,,
+0e8d532a62ea1ee7,98915,Ibis Meknès,9.0,Personnel de la réception,,,,,
+4b129b2192589932,98347,Pullman Mazagan Royal Golf & Spa,8.0,la taille de l'hôtel néant,,,,,
+4f311f3c1ed01371,5955374,Ibis Abdelmoumen Casa Centre,8.0,Location,location,location,,,
+f8873c1aa0568460,1924405,Mövenpick Hotel Mansour Eddahbi Marrakech,7.0,"Reasonable family holiday in a 4* star hotel. Property is gorgeous. Lobby is fabulous and the breakfast buffet is like any other decent hotel. The pools are well laid out and the adult only pool looked lovely. The sun beds and adequate and there is plenty. The spa is nice with plenty of availability and the staff and properly trained and professional. Location is super, short taxi to the medina and walking distance to the new city. There are some really good restaurants all within walking distance. Get your google maps out. The rooms were dated, the furniture and carpets needed cleaning badly. The service was very poor from check in,to the pool, to the bar. If your visiting during high season expect to wait for any kind of attention.","room, service, breakfast, location, pool","room, service, breakfast, cleanliness, location, value, pool, restaurant",,,
+0d8a98babd59169b,98347,Pullman Mazagan Royal Golf & Spa,1.0,"La vue La nourriture est catastrophique 
+Le buffet du petit-déjeuner déjeuner est une calamité.... c est un désastre.",breakfast,breakfast,,,
